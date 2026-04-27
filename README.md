@@ -1,2 +1,57 @@
-# visitor-insight-pipeline
-Cleans, analyzes, and visualizes visitor ticketing and survey data using Python, pandas, and matplotlib. Produces charts and a summary report with actionable insights.
+# Visitor Insight Pipeline
+
+A Python data analytics project that cleans, analyzes, and visualizes visitor data to support data-informed decision-making. Covers the full analytics lifecycle across ticketing, survey responses, and audience engagement for a large venue operation.
+
+## What It Does
+
+- **Data cleaning**: removes duplicates, handles missing values, caps outliers, and validates records across two datasets (ticketing + surveys)
+- **Analysis**: monthly visitor trends, revenue tracking, ticket type breakdowns, satisfaction scoring by demographics, recommendation rates, and discovery channel analysis
+- **Visualization**: produces charts (bar, line, pie, horizontal bar) using matplotlib
+- **Reporting**: generates a summary report with key findings and actionable recommendations
+
+## Tech Stack
+
+- Python (pandas, numpy, matplotlib)
+- CSV data ingestion and cleaning
+- Statistical analysis and aggregation
+- Data visualization
+
+## Project Structure
+
+```
+visitor-insight-pipeline/
+    data/
+        ticketing_data.csv
+        survey_data.csv
+    output/
+        monthly_overview.png
+        ticket_types.png
+        satisfaction_analysis.png
+        recommendations.png
+        discovery_channels.png
+        summary_report.txt
+    generate_data.py
+    analyze.py
+    requirements.txt
+    README.md
+```
+
+## How to Run
+
+```bash
+pip install pandas numpy matplotlib
+python generate_data.py
+python analyze.py
+```
+
+Outputs are saved to the `output/` directory.
+
+## Sample Outputs
+
+The analysis produces:
+- Monthly visitor count and revenue trends
+- Visitor breakdown by ticket type and purchase channel
+- Satisfaction scores segmented by age group and visit reason
+- Recommendation likelihood distribution
+- Discovery channel analysis (how visitors found the venue)
+- A text-based summary report with key findings and recommendations

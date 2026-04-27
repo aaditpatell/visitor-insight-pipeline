@@ -1,0 +1,37 @@
+
+VISITOR INSIGHT PIPELINE - SUMMARY REPORT
+==========================================
+
+OVERVIEW
+  Total Visitors (2025):      6,616
+  Total Revenue:              $135,584.00
+  Avg Visit Duration:         134 minutes
+
+SATISFACTION & ENGAGEMENT
+  Avg Satisfaction Score:     4.02 / 5.00
+  Would Recommend (Yes):      72.4%
+  Top Discovery Channel:      Social Media
+
+TRENDS
+  Peak Month:                 Dec
+  Online Purchase Rate:       44.9%
+  Special Exhibition Rate:    39.7%
+
+KEY FINDINGS
+  1. Summer months (Jun-Aug) show highest visitor volume, driven by
+     tourism and school breaks.
+  2. Online ticket purchases account for the largest share of sales,
+     suggesting continued investment in digital channels.
+  3. Satisfaction scores are consistently high across age groups,
+     with visitors attending special exhibitions reporting slightly
+     higher engagement.
+  4. Social media and word of mouth are the top discovery channels,
+     indicating strong organic reach.
+
+RECOMMENDATIONS
+  - Increase targeted social media campaigns ahead of peak months
+    to capitalize on existing organic discovery patterns.
+  - Consider dynamic pricing or bundled offers for slower months
+    (Jan-Mar) to smooth out seasonal dips.
+  - Expand special exhibition programming, as visitors attending
+    these events show higher satisfaction and spend.

@@ -1,0 +1,1201 @@
+survey_date,age_group,satisfaction_score,would_recommend,visit_reason,heard_from
+2025-08-25,18-24,5.0,Probably,General Visit,Other
+2025-05-01,25-34,5.0,Probably,First Visit,Social Media
+2025-08-28,25-34,5.0,Definitely,General Visit,Other
+2025-06-15,18-24,4.0,Definitely,General Visit,Website
+2025-11-03,35-44,4.0,Definitely Not,First Visit,Advertisement
+2025-08-31,25-34,5.0,Definitely,First Visit,Word of Mouth
+2025-10-08,55-64,2.0,Definitely,School/Group Trip,School
+2025-07-01,55-64,4.0,Definitely,School/Group Trip,Other
+2025-04-03,45-54,4.0,Probably Not,General Visit,Website
+2025-01-14,18-24,2.0,Not Sure,General Visit,Word of Mouth
+2025-11-02,18-24,5.0,Definitely,Special Exhibition,School
+2025-07-08,45-54,4.0,Definitely,Membership Event,Website
+2025-01-25,45-54,5.0,Probably Not,Special Exhibition,Advertisement
+2025-11-17,35-44,5.0,Probably,Special Exhibition,Social Media
+2025-10-03,65+,4.0,Definitely,General Visit,Advertisement
+2025-03-10,55-64,4.0,Probably,General Visit,Other
+2025-07-23,,4.0,Definitely,Special Exhibition,Word of Mouth
+2025-12-16,18-24,5.0,Probably,First Visit,Word of Mouth
+2025-07-22,25-34,4.0,Not Sure,General Visit,Other
+2025-08-27,65+,5.0,Probably,General Visit,Word of Mouth
+2025-12-15,35-44,4.0,Not Sure,General Visit,Website
+2025-02-07,35-44,5.0,Probably,General Visit,Website
+2025-07-12,65+,5.0,Definitely,First Visit,Social Media
+2025-01-21,55-64,4.0,Definitely,General Visit,Social Media
+2025-08-23,25-34,5.0,Definitely,Special Exhibition,Website
+2025-12-22,25-34,3.0,Probably,General Visit,Social Media
+2025-09-16,18-24,1.0,Probably Not,Special Exhibition,Website
+2025-04-11,55-64,2.0,Probably,Special Exhibition,Word of Mouth
+2025-02-26,35-44,5.0,Probably,General Visit,Advertisement
+2025-02-03,45-54,5.0,Definitely,Special Exhibition,Advertisement
+2025-10-26,65+,1.0,Definitely Not,Special Exhibition,Word of Mouth
+2025-07-27,45-54,4.0,Definitely,First Visit,Advertisement
+2025-06-05,35-44,4.0,Definitely,General Visit,Social Media
+2025-05-07,35-44,4.0,Not Sure,Special Exhibition,Social Media
+2025-05-29,55-64,4.0,Probably,First Visit,Website
+2025-08-15,55-64,5.0,Probably,General Visit,Website
+2025-04-20,35-44,1.0,Probably Not,Membership Event,Website
+2025-09-15,35-44,5.0,Definitely,General Visit,Website
+2025-10-23,35-44,4.0,Definitely,First Visit,Social Media
+2025-06-20,45-54,3.0,Not Sure,General Visit,Social Media
+2025-05-21,18-24,3.0,Probably,Membership Event,Social Media
+2025-02-17,65+,4.0,Probably,Special Exhibition,Word of Mouth
+2025-09-07,25-34,3.0,Probably,Special Exhibition,Word of Mouth
+2025-06-12,55-64,5.0,Definitely,Membership Event,Website
+2025-08-25,55-64,5.0,Probably,Special Exhibition,Advertisement
+2025-02-21,25-34,4.0,Not Sure,General Visit,School
+2025-08-09,35-44,5.0,Definitely,Special Exhibition,Social Media
+2025-07-03,55-64,5.0,Probably,General Visit,Other
+2025-11-30,25-34,4.0,Not Sure,School/Group Trip,Social Media
+2025-03-16,65+,5.0,Definitely,General Visit,Website
+2025-12-28,25-34,4.0,Definitely Not,Special Exhibition,Other
+2025-12-18,65+,5.0,Not Sure,Special Exhibition,Website
+2025-08-05,35-44,2.0,Definitely,General Visit,Other
+2025-12-14,45-54,1.0,Not Sure,Special Exhibition,Social Media
+2025-12-26,35-44,5.0,Probably,Special Exhibition,Word of Mouth
+2025-02-16,25-34,4.0,Probably,School/Group Trip,Social Media
+2025-05-11,35-44,3.0,Probably,General Visit,Word of Mouth
+2025-07-15,35-44,4.0,Not Sure,General Visit,Advertisement
+2025-07-01,45-54,4.0,Definitely,Special Exhibition,Social Media
+2025-01-24,45-54,4.0,Definitely,Membership Event,Advertisement
+2025-02-15,25-34,4.0,Definitely,School/Group Trip,Website
+2025-01-13,35-44,5.0,Definitely,School/Group Trip,Advertisement
+2025-05-07,18-24,4.0,Definitely,General Visit,Word of Mouth
+2025-04-09,25-34,4.0,Not Sure,Special Exhibition,School
+2025-08-24,55-64,3.0,Probably,School/Group Trip,Website
+2025-04-15,18-24,4.0,Probably,Special Exhibition,Website
+2025-02-01,25-34,5.0,Definitely,Special Exhibition,Website
+2025-12-17,18-24,1.0,Probably,General Visit,Word of Mouth
+2025-03-17,35-44,3.0,Probably Not,School/Group Trip,Other
+2025-01-31,45-54,5.0,Not Sure,General Visit,Website
+2025-12-31,25-34,5.0,Probably,General Visit,Website
+2025-03-24,25-34,5.0,Definitely,General Visit,School
+2025-10-25,35-44,5.0,Probably,General Visit,Social Media
+2025-04-01,55-64,5.0,Definitely,General Visit,Advertisement
+2025-03-12,25-34,5.0,Definitely Not,Special Exhibition,Word of Mouth
+2025-02-14,45-54,4.0,Definitely,School/Group Trip,Website
+2025-12-16,18-24,1.0,Probably,First Visit,Word of Mouth
+2025-06-30,45-54,2.0,Probably,General Visit,Advertisement
+2025-11-23,25-34,5.0,Definitely,Special Exhibition,Social Media
+2025-01-05,18-24,3.0,Definitely,School/Group Trip,Word of Mouth
+2025-07-11,45-54,5.0,Definitely,General Visit,Advertisement
+2025-04-22,18-24,5.0,Probably,Special Exhibition,Word of Mouth
+2025-12-30,55-64,3.0,Probably,Special Exhibition,Website
+2025-09-23,25-34,5.0,Definitely,First Visit,Social Media
+2025-08-23,18-24,4.0,Definitely,Membership Event,Other
+2025-06-22,18-24,3.0,Probably,General Visit,Website
+2025-01-09,35-44,5.0,Not Sure,First Visit,Social Media
+2025-02-14,18-24,4.0,Definitely,General Visit,School
+2025-11-19,65+,5.0,Not Sure,Special Exhibition,Social Media
+2025-08-18,18-24,3.0,Probably,School/Group Trip,Word of Mouth
+2025-08-31,25-34,4.0,Probably,School/Group Trip,Word of Mouth
+2025-09-13,25-34,5.0,Probably Not,School/Group Trip,School
+2025-05-28,35-44,5.0,Probably,Special Exhibition,Social Media
+2025-02-04,55-64,5.0,Not Sure,Special Exhibition,Word of Mouth
+2025-09-06,,5.0,Probably,Special Exhibition,School
+2025-06-19,35-44,4.0,Definitely,School/Group Trip,Advertisement
+2025-10-03,,5.0,Probably Not,Special Exhibition,Other
+2025-04-08,25-34,3.0,Definitely,Special Exhibition,Social Media
+2025-08-16,45-54,3.0,Not Sure,General Visit,Word of Mouth
+2025-10-01,45-54,5.0,Not Sure,Special Exhibition,School
+2025-10-18,35-44,4.0,Not Sure,First Visit,Word of Mouth
+2025-10-14,35-44,3.0,Probably Not,Membership Event,Advertisement
+2025-11-04,25-34,4.0,Not Sure,School/Group Trip,Social Media
+2025-07-08,55-64,4.0,Definitely,Membership Event,Other
+2025-09-28,45-54,5.0,Probably,School/Group Trip,School
+2025-11-11,25-34,5.0,Probably,First Visit,Advertisement
+2025-06-13,25-34,5.0,Definitely,Special Exhibition,Website
+2025-10-27,35-44,2.0,Definitely,Special Exhibition,Word of Mouth
+2025-08-17,35-44,3.0,Not Sure,School/Group Trip,Social Media
+2025-12-29,55-64,2.0,Probably Not,General Visit,Advertisement
+2025-08-01,25-34,4.0,Probably Not,Membership Event,Website
+2025-07-24,45-54,5.0,Definitely,General Visit,Website
+2025-09-23,25-34,5.0,Probably Not,General Visit,Word of Mouth
+2025-03-12,18-24,4.0,Probably Not,School/Group Trip,Website
+2025-09-23,35-44,4.0,Definitely,General Visit,Social Media
+2025-06-14,25-34,3.0,Definitely,Membership Event,Advertisement
+2025-08-28,25-34,5.0,Not Sure,First Visit,Social Media
+2025-05-12,65+,5.0,Not Sure,General Visit,Advertisement
+2025-05-22,45-54,5.0,Definitely,General Visit,Social Media
+2025-08-01,65+,4.0,Probably,General Visit,Social Media
+2025-10-29,55-64,3.0,Probably,Special Exhibition,Social Media
+2025-06-16,55-64,5.0,Probably,Membership Event,School
+2025-02-19,25-34,5.0,Probably Not,General Visit,Social Media
+2025-05-13,18-24,2.0,Probably Not,General Visit,Word of Mouth
+2025-06-27,25-34,5.0,Probably Not,General Visit,Social Media
+2025-12-23,35-44,4.0,Not Sure,Special Exhibition,Other
+2025-01-30,18-24,4.0,Definitely,Special Exhibition,Website
+2025-09-20,65+,5.0,Definitely,School/Group Trip,Advertisement
+2025-02-24,18-24,3.0,Definitely,General Visit,Social Media
+2025-06-29,65+,3.0,Probably,General Visit,Other
+2025-08-17,45-54,,Probably,Special Exhibition,Social Media
+2025-12-12,65+,5.0,Definitely,Special Exhibition,School
+2025-04-26,18-24,5.0,Definitely,First Visit,School
+2025-03-06,35-44,4.0,Probably,Special Exhibition,Word of Mouth
+2025-12-02,45-54,5.0,Not Sure,School/Group Trip,Social Media
+2025-04-08,65+,3.0,Probably,General Visit,Social Media
+2025-02-02,45-54,4.0,Definitely,First Visit,Advertisement
+2025-01-21,55-64,5.0,Definitely,General Visit,School
+2025-03-24,35-44,4.0,Definitely,School/Group Trip,School
+2025-01-24,35-44,3.0,Probably,First Visit,Other
+2025-09-11,35-44,5.0,Probably,General Visit,Social Media
+2025-05-31,18-24,4.0,Not Sure,Membership Event,Website
+2025-03-27,35-44,5.0,Probably,Special Exhibition,Advertisement
+2025-08-27,35-44,4.0,Probably,General Visit,Website
+2025-12-20,18-24,2.0,Probably,General Visit,School
+2025-10-12,18-24,3.0,Probably,First Visit,School
+2025-04-06,35-44,3.0,Definitely,General Visit,Website
+2025-04-23,25-34,3.0,Definitely,Special Exhibition,Social Media
+2025-07-04,18-24,2.0,Definitely,General Visit,Word of Mouth
+2025-05-28,55-64,4.0,Probably,General Visit,Website
+2025-11-16,45-54,4.0,Probably,School/Group Trip,Website
+2025-03-10,25-34,5.0,Probably,School/Group Trip,Word of Mouth
+2025-08-21,35-44,4.0,Probably,School/Group Trip,Website
+2025-11-17,65+,2.0,Definitely,School/Group Trip,School
+2025-08-28,18-24,4.0,Probably,General Visit,Social Media
+2025-09-18,45-54,5.0,Probably Not,Special Exhibition,Advertisement
+2025-09-21,25-34,4.0,Definitely,Special Exhibition,Advertisement
+2025-09-22,65+,,Definitely,General Visit,Social Media
+2025-10-13,35-44,3.0,Definitely,Special Exhibition,Social Media
+2025-08-10,45-54,4.0,Definitely,General Visit,Social Media
+2025-02-06,35-44,5.0,Definitely,General Visit,Social Media
+2025-02-19,55-64,5.0,Definitely,Membership Event,School
+2025-05-25,25-34,3.0,Definitely,General Visit,Word of Mouth
+2025-06-26,25-34,5.0,Definitely Not,Special Exhibition,Other
+2025-03-15,65+,5.0,Definitely,School/Group Trip,Advertisement
+2025-02-20,18-24,5.0,Probably Not,General Visit,Word of Mouth
+2025-12-06,65+,5.0,Definitely,Special Exhibition,Advertisement
+2025-05-25,35-44,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-07-22,25-34,4.0,Definitely,School/Group Trip,Other
+2025-10-29,25-34,3.0,Definitely,Special Exhibition,Social Media
+2025-03-23,25-34,4.0,Definitely,General Visit,Word of Mouth
+2025-01-19,25-34,4.0,Not Sure,General Visit,Word of Mouth
+2025-02-21,18-24,4.0,Definitely,Special Exhibition,Website
+2025-08-08,18-24,3.0,Definitely,General Visit,Word of Mouth
+2025-03-26,35-44,5.0,Definitely,General Visit,Social Media
+2025-04-17,18-24,5.0,Not Sure,Special Exhibition,Advertisement
+2025-07-04,25-34,4.0,Definitely,Membership Event,Website
+2025-11-03,55-64,5.0,Definitely,General Visit,Social Media
+2025-02-08,45-54,4.0,Probably,General Visit,Advertisement
+2025-10-08,45-54,5.0,Definitely,Special Exhibition,School
+2025-01-20,55-64,5.0,Probably Not,General Visit,Advertisement
+2025-01-02,55-64,4.0,Probably,Membership Event,School
+2025-02-18,55-64,5.0,Probably,General Visit,Word of Mouth
+2025-05-07,45-54,5.0,Probably,Membership Event,Social Media
+2025-11-06,25-34,2.0,Not Sure,Membership Event,Website
+2025-07-18,25-34,5.0,Not Sure,General Visit,Word of Mouth
+2025-12-14,45-54,4.0,Not Sure,Special Exhibition,Word of Mouth
+2025-02-12,35-44,4.0,Probably,School/Group Trip,Word of Mouth
+2025-10-07,25-34,1.0,Not Sure,General Visit,Website
+2025-12-19,45-54,4.0,Definitely,General Visit,Social Media
+2025-11-07,25-34,4.0,Definitely,Special Exhibition,School
+2025-01-03,18-24,4.0,Definitely,General Visit,Advertisement
+2025-02-08,45-54,4.0,Definitely,General Visit,Word of Mouth
+2025-02-12,25-34,5.0,Not Sure,Special Exhibition,Advertisement
+2025-04-23,65+,5.0,Definitely,Special Exhibition,Other
+2025-09-06,25-34,4.0,Probably,Special Exhibition,Social Media
+2025-10-19,55-64,5.0,Definitely,School/Group Trip,Social Media
+2025-03-04,65+,4.0,Definitely,General Visit,Social Media
+2025-02-12,25-34,4.0,Definitely,First Visit,Website
+2025-01-03,65+,5.0,Definitely Not,Special Exhibition,Other
+2025-06-20,25-34,5.0,Probably Not,Special Exhibition,Website
+2025-12-27,25-34,2.0,Definitely Not,School/Group Trip,Website
+2025-11-28,25-34,5.0,Definitely,General Visit,Website
+2025-11-08,25-34,5.0,Definitely,School/Group Trip,Word of Mouth
+2025-07-01,25-34,4.0,Probably,General Visit,Website
+2025-02-23,35-44,4.0,Probably,Special Exhibition,Advertisement
+2025-10-18,55-64,5.0,Definitely,Membership Event,Website
+2025-12-11,65+,5.0,Definitely Not,School/Group Trip,Website
+2025-04-12,45-54,3.0,Probably,Special Exhibition,Advertisement
+2025-05-06,25-34,4.0,Probably,Special Exhibition,Other
+2025-12-03,25-34,4.0,Not Sure,Membership Event,Other
+2025-07-18,25-34,5.0,Not Sure,General Visit,School
+2025-06-24,18-24,4.0,Probably,Special Exhibition,Word of Mouth
+2025-11-12,18-24,4.0,Definitely,School/Group Trip,Social Media
+2025-10-24,25-34,4.0,Not Sure,Special Exhibition,Advertisement
+2025-01-27,35-44,4.0,Definitely,Special Exhibition,Social Media
+2025-06-24,35-44,4.0,Definitely,Membership Event,Word of Mouth
+2025-03-17,18-24,5.0,Definitely,General Visit,School
+2025-12-17,25-34,4.0,Definitely,Membership Event,Website
+2025-07-15,,5.0,Not Sure,General Visit,Other
+2025-04-17,18-24,4.0,Definitely,Special Exhibition,School
+2025-08-28,65+,5.0,Probably,General Visit,School
+2025-03-23,35-44,3.0,Not Sure,School/Group Trip,Word of Mouth
+2025-10-29,25-34,5.0,Definitely,General Visit,School
+2025-11-26,35-44,4.0,Definitely,General Visit,Website
+2025-10-13,18-24,3.0,Definitely,Special Exhibition,Social Media
+2025-11-19,25-34,5.0,Probably,Special Exhibition,Advertisement
+2025-12-05,25-34,3.0,Definitely,Membership Event,Social Media
+2025-07-27,45-54,5.0,Definitely,General Visit,Social Media
+2025-09-08,45-54,4.0,Definitely,School/Group Trip,Website
+2025-04-08,35-44,3.0,Probably,Special Exhibition,Word of Mouth
+2025-11-02,25-34,4.0,Probably,Special Exhibition,Word of Mouth
+2025-08-23,25-34,4.0,Probably,Special Exhibition,School
+2025-12-22,55-64,5.0,Definitely,School/Group Trip,Social Media
+2025-06-22,35-44,5.0,Not Sure,General Visit,Website
+2025-03-03,55-64,5.0,Not Sure,Special Exhibition,Word of Mouth
+2025-08-16,65+,5.0,Definitely,Special Exhibition,Advertisement
+2025-12-18,35-44,5.0,Definitely,Special Exhibition,Other
+2025-10-11,18-24,4.0,Probably,First Visit,Other
+2025-12-03,25-34,5.0,Probably,General Visit,Advertisement
+2025-12-22,35-44,4.0,Probably,General Visit,Advertisement
+2025-06-02,45-54,5.0,Definitely Not,General Visit,Word of Mouth
+2025-09-07,18-24,4.0,Probably,First Visit,Other
+2025-02-11,55-64,5.0,Definitely,General Visit,Other
+2025-06-12,35-44,2.0,Probably Not,Special Exhibition,Word of Mouth
+2025-08-04,18-24,5.0,Not Sure,General Visit,Social Media
+2025-02-09,35-44,4.0,Definitely,First Visit,Advertisement
+2025-03-08,25-34,5.0,Probably Not,School/Group Trip,Website
+2025-07-31,45-54,3.0,Probably Not,General Visit,Other
+2025-12-21,25-34,5.0,Definitely,Membership Event,School
+2025-05-11,35-44,5.0,Definitely,General Visit,Social Media
+2025-04-21,65+,5.0,Definitely,General Visit,Social Media
+2025-03-04,25-34,2.0,Probably,Membership Event,Website
+2025-01-22,35-44,5.0,Definitely,Membership Event,Social Media
+2025-02-21,35-44,4.0,Not Sure,Special Exhibition,School
+2025-02-20,65+,5.0,Definitely,Membership Event,Advertisement
+2025-03-13,45-54,5.0,Definitely Not,Special Exhibition,Website
+2025-01-17,25-34,3.0,Not Sure,First Visit,Advertisement
+2025-03-05,18-24,4.0,Probably,General Visit,Other
+2025-02-01,35-44,5.0,Probably,Membership Event,Other
+2025-12-27,65+,4.0,Probably Not,School/Group Trip,Website
+2025-03-07,18-24,3.0,Definitely,General Visit,School
+2025-07-06,25-34,5.0,Probably,General Visit,Word of Mouth
+2025-08-21,35-44,4.0,Definitely,Special Exhibition,Other
+2025-01-27,35-44,5.0,Definitely,General Visit,Word of Mouth
+2025-06-06,25-34,4.0,Probably,First Visit,Advertisement
+2025-10-05,25-34,4.0,Probably,School/Group Trip,Word of Mouth
+2025-01-15,,3.0,Probably,General Visit,Advertisement
+2025-11-16,65+,5.0,Definitely,School/Group Trip,Social Media
+2025-12-02,25-34,4.0,Definitely,School/Group Trip,School
+2025-12-03,18-24,5.0,Definitely,General Visit,Word of Mouth
+2025-02-13,35-44,5.0,Not Sure,General Visit,Word of Mouth
+2025-01-04,45-54,5.0,Probably,General Visit,School
+2025-05-25,55-64,5.0,Definitely Not,Special Exhibition,Website
+2025-08-17,25-34,4.0,Definitely,Special Exhibition,Other
+2025-12-24,18-24,5.0,Not Sure,School/Group Trip,Social Media
+2025-06-30,35-44,5.0,Probably,School/Group Trip,Other
+2025-07-22,18-24,5.0,Probably Not,General Visit,Social Media
+2025-12-17,25-34,3.0,Not Sure,General Visit,Word of Mouth
+2025-05-06,18-24,3.0,Probably,General Visit,Social Media
+2025-01-18,35-44,4.0,Definitely Not,First Visit,School
+2025-06-04,55-64,3.0,Definitely,Special Exhibition,School
+2025-08-30,35-44,5.0,Probably,School/Group Trip,Website
+2025-06-28,18-24,2.0,Definitely,General Visit,Other
+2025-01-03,18-24,4.0,Probably,General Visit,Social Media
+2025-08-01,25-34,5.0,Definitely,General Visit,Website
+2025-02-15,25-34,4.0,Probably,School/Group Trip,Advertisement
+2025-05-10,25-34,5.0,Definitely,Special Exhibition,Advertisement
+2025-12-23,25-34,5.0,Definitely,Special Exhibition,Social Media
+2025-01-09,25-34,5.0,Probably,General Visit,Website
+2025-04-27,45-54,4.0,Definitely Not,Special Exhibition,Website
+2025-10-22,55-64,5.0,Definitely,Special Exhibition,Social Media
+2025-05-23,55-64,3.0,Probably,Special Exhibition,Social Media
+2025-11-05,35-44,5.0,Definitely,Special Exhibition,School
+2025-04-07,55-64,3.0,Definitely,General Visit,Advertisement
+2025-07-12,25-34,2.0,Not Sure,Special Exhibition,Website
+2025-01-15,18-24,4.0,Definitely,General Visit,Social Media
+2025-01-18,65+,5.0,Definitely,Special Exhibition,Other
+2025-01-28,65+,5.0,Definitely,Membership Event,Website
+2025-09-29,25-34,5.0,Definitely,General Visit,Word of Mouth
+2025-07-20,35-44,4.0,Definitely,Special Exhibition,Advertisement
+2025-06-23,35-44,2.0,Definitely,General Visit,Social Media
+2025-11-25,65+,5.0,Definitely,Membership Event,Word of Mouth
+2025-02-13,25-34,5.0,Definitely,Special Exhibition,Website
+2025-12-19,45-54,4.0,Definitely,General Visit,Word of Mouth
+2025-05-12,55-64,5.0,Definitely Not,General Visit,Advertisement
+2025-12-20,18-24,3.0,Definitely,Special Exhibition,Word of Mouth
+2025-11-24,35-44,2.0,Definitely,General Visit,Website
+2025-08-31,65+,5.0,Probably Not,Special Exhibition,Social Media
+2025-02-08,25-34,4.0,Not Sure,Special Exhibition,Website
+2025-04-17,55-64,5.0,Not Sure,General Visit,Word of Mouth
+2025-10-13,55-64,4.0,Definitely,Membership Event,Advertisement
+2025-09-22,55-64,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-08-30,45-54,4.0,Not Sure,School/Group Trip,Other
+2025-04-19,35-44,5.0,Probably,General Visit,Website
+2025-06-05,25-34,4.0,Definitely,General Visit,Advertisement
+2025-02-21,55-64,5.0,Probably,Special Exhibition,School
+2025-03-10,35-44,4.0,Probably,First Visit,Website
+2025-11-18,65+,4.0,Not Sure,General Visit,Website
+2025-01-15,35-44,3.0,Not Sure,First Visit,Website
+2025-08-26,25-34,5.0,Definitely,Membership Event,Social Media
+2025-05-07,45-54,4.0,Probably,First Visit,Advertisement
+2025-01-06,45-54,4.0,Not Sure,Membership Event,Social Media
+2025-09-06,25-34,,Definitely,Membership Event,Website
+2025-04-13,35-44,4.0,Definitely,School/Group Trip,Website
+2025-10-29,25-34,1.0,Definitely,Special Exhibition,Word of Mouth
+2025-03-26,35-44,4.0,Definitely,School/Group Trip,Word of Mouth
+2025-12-24,35-44,4.0,Definitely,General Visit,Social Media
+2025-04-30,25-34,4.0,Definitely,Special Exhibition,Advertisement
+2025-02-19,35-44,4.0,Probably,General Visit,Word of Mouth
+2025-06-03,25-34,5.0,Probably Not,Special Exhibition,Website
+2025-09-14,35-44,5.0,Definitely,School/Group Trip,Social Media
+2025-05-17,45-54,4.0,Definitely,General Visit,Word of Mouth
+2025-06-22,18-24,4.0,Definitely,General Visit,Social Media
+2025-08-11,35-44,4.0,Definitely,General Visit,Social Media
+2025-11-14,65+,4.0,Not Sure,First Visit,Website
+2025-11-09,45-54,4.0,Probably,School/Group Trip,Social Media
+2025-07-06,45-54,2.0,Definitely,Membership Event,Other
+2025-01-27,25-34,5.0,Definitely,School/Group Trip,Website
+2025-08-16,55-64,5.0,Definitely,Special Exhibition,Other
+2025-11-03,35-44,4.0,Probably,Special Exhibition,Word of Mouth
+2025-06-15,45-54,5.0,Not Sure,General Visit,Website
+2025-10-22,35-44,5.0,Probably Not,Special Exhibition,School
+2025-12-29,18-24,5.0,Probably,Special Exhibition,Other
+2025-03-23,18-24,5.0,Definitely,Special Exhibition,Website
+2025-06-11,18-24,4.0,Probably,Membership Event,Website
+2025-05-25,45-54,5.0,Definitely,Special Exhibition,Website
+2025-04-23,25-34,4.0,Probably,Special Exhibition,Word of Mouth
+2025-05-28,25-34,5.0,Probably,General Visit,Social Media
+2025-08-17,18-24,4.0,Probably,School/Group Trip,Advertisement
+2025-02-02,35-44,4.0,Probably,Special Exhibition,Advertisement
+2025-06-11,35-44,3.0,Probably,General Visit,Other
+2025-09-08,25-34,2.0,Probably,First Visit,Advertisement
+2025-01-21,18-24,,Probably,Special Exhibition,Advertisement
+2025-08-16,25-34,5.0,Probably,Special Exhibition,Word of Mouth
+2025-09-25,45-54,3.0,Probably,General Visit,Social Media
+2025-01-04,,5.0,Definitely,First Visit,Advertisement
+2025-05-02,65+,4.0,Definitely,Special Exhibition,Social Media
+2025-12-06,45-54,3.0,Probably,General Visit,Social Media
+2025-10-10,35-44,4.0,Probably,First Visit,Website
+2025-05-01,35-44,4.0,Probably Not,School/Group Trip,Website
+2025-04-11,55-64,3.0,Definitely,General Visit,Word of Mouth
+2025-07-09,35-44,1.0,Definitely,First Visit,Website
+2025-06-01,35-44,4.0,Not Sure,Membership Event,Advertisement
+2025-08-29,18-24,3.0,Probably,General Visit,Website
+2025-01-31,45-54,4.0,Probably,Special Exhibition,Social Media
+2025-05-14,65+,4.0,Definitely,Special Exhibition,Word of Mouth
+2025-11-26,35-44,1.0,Probably,Special Exhibition,Social Media
+2025-08-13,45-54,4.0,Probably,First Visit,Word of Mouth
+2025-08-16,18-24,,Definitely,Membership Event,Social Media
+2025-05-23,,4.0,Not Sure,Special Exhibition,Word of Mouth
+2025-03-07,25-34,5.0,Probably,Special Exhibition,Social Media
+2025-12-15,18-24,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-07-17,65+,5.0,Not Sure,General Visit,Advertisement
+2025-08-21,55-64,5.0,Definitely,General Visit,Word of Mouth
+2025-12-03,25-34,5.0,Definitely,General Visit,Word of Mouth
+2025-07-03,65+,2.0,Definitely,General Visit,Advertisement
+2025-08-04,45-54,4.0,Definitely Not,General Visit,Other
+2025-11-09,25-34,4.0,Probably Not,General Visit,Word of Mouth
+2025-05-18,45-54,4.0,Definitely,General Visit,Website
+2025-03-30,35-44,5.0,Definitely Not,Special Exhibition,Other
+2025-09-03,55-64,,Probably Not,Membership Event,Advertisement
+2025-01-14,35-44,5.0,Probably,Special Exhibition,Social Media
+2025-05-01,18-24,,Not Sure,Special Exhibition,School
+2025-11-26,55-64,3.0,Definitely,First Visit,Website
+2025-10-14,18-24,4.0,Probably,Membership Event,Social Media
+2025-02-03,35-44,5.0,Definitely,General Visit,Social Media
+2025-02-13,35-44,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-10-25,18-24,4.0,Probably,School/Group Trip,Advertisement
+2025-10-05,25-34,,Definitely Not,General Visit,Website
+2025-08-05,35-44,4.0,Definitely,General Visit,Word of Mouth
+2025-03-15,35-44,4.0,Probably,Special Exhibition,Advertisement
+2025-03-30,25-34,4.0,Probably,Special Exhibition,Website
+2025-05-31,65+,4.0,Definitely,Special Exhibition,Other
+2025-03-10,18-24,3.0,Definitely,General Visit,Advertisement
+2025-05-28,45-54,4.0,Probably,First Visit,Social Media
+2025-01-21,35-44,4.0,Definitely,Special Exhibition,Word of Mouth
+2025-11-28,25-34,1.0,Probably,Membership Event,Word of Mouth
+2025-05-04,35-44,4.0,Probably Not,General Visit,Social Media
+2025-12-27,35-44,3.0,Definitely,General Visit,Website
+2025-06-19,25-34,4.0,Probably Not,School/Group Trip,Website
+2025-01-12,35-44,5.0,Probably,School/Group Trip,Advertisement
+2025-11-15,45-54,2.0,Probably,School/Group Trip,Social Media
+2025-11-11,18-24,5.0,Not Sure,Special Exhibition,Website
+2025-12-18,45-54,4.0,Definitely,School/Group Trip,Website
+2025-11-02,35-44,5.0,Definitely,Special Exhibition,School
+2025-08-04,25-34,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-08-03,35-44,4.0,Definitely,School/Group Trip,Website
+2025-09-02,65+,5.0,Definitely,School/Group Trip,Word of Mouth
+2025-10-21,18-24,3.0,Probably,Special Exhibition,Word of Mouth
+2025-05-24,25-34,5.0,Probably,Membership Event,Social Media
+2025-03-25,18-24,4.0,Probably,Special Exhibition,Word of Mouth
+2025-07-11,45-54,5.0,Definitely,Special Exhibition,Advertisement
+2025-01-15,18-24,3.0,Definitely,First Visit,Social Media
+2025-03-10,25-34,5.0,Probably Not,General Visit,Website
+2025-07-01,65+,4.0,Definitely,Membership Event,Other
+2025-04-06,18-24,4.0,Probably,Special Exhibition,Social Media
+2025-02-24,55-64,1.0,Definitely,Special Exhibition,Website
+2025-11-11,45-54,1.0,Not Sure,Membership Event,Word of Mouth
+2025-08-07,45-54,4.0,Definitely,School/Group Trip,Advertisement
+2025-12-12,45-54,4.0,Not Sure,General Visit,Website
+2025-01-13,25-34,5.0,Definitely,School/Group Trip,Website
+2025-10-20,35-44,2.0,Probably,School/Group Trip,Website
+2025-05-03,25-34,4.0,Definitely,First Visit,Social Media
+2025-07-07,35-44,5.0,Definitely,School/Group Trip,Website
+2025-06-02,45-54,1.0,Not Sure,Membership Event,Word of Mouth
+2025-11-24,65+,4.0,Definitely,Special Exhibition,School
+2025-10-16,45-54,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-04-22,45-54,3.0,Definitely,Special Exhibition,Other
+2025-03-15,45-54,3.0,Definitely,General Visit,Website
+2025-05-08,25-34,5.0,Definitely,School/Group Trip,Social Media
+2025-11-14,18-24,3.0,Definitely,School/Group Trip,Website
+2025-05-03,25-34,3.0,Not Sure,General Visit,Word of Mouth
+2025-08-31,45-54,4.0,Definitely,Special Exhibition,Website
+2025-03-01,25-34,3.0,Probably,School/Group Trip,Social Media
+2025-11-13,25-34,4.0,Definitely,Special Exhibition,Website
+2025-03-11,35-44,5.0,Probably,General Visit,Social Media
+2025-09-16,55-64,4.0,Definitely,Special Exhibition,Word of Mouth
+2025-09-07,25-34,4.0,Definitely,General Visit,Word of Mouth
+2025-11-01,65+,4.0,Not Sure,Special Exhibition,Social Media
+2025-06-10,45-54,4.0,Probably,Membership Event,Word of Mouth
+2025-02-17,65+,5.0,Probably,Special Exhibition,Advertisement
+2025-08-21,45-54,5.0,Definitely,General Visit,Social Media
+2025-09-18,18-24,2.0,Not Sure,General Visit,Website
+2025-05-14,35-44,5.0,Definitely,School/Group Trip,Word of Mouth
+2025-09-04,55-64,4.0,Definitely Not,School/Group Trip,Advertisement
+2025-10-31,45-54,2.0,Probably,School/Group Trip,Word of Mouth
+2025-11-17,25-34,5.0,Probably,General Visit,Website
+2025-03-18,35-44,2.0,Definitely,General Visit,Website
+2025-05-10,18-24,4.0,Not Sure,General Visit,Website
+2025-07-16,45-54,4.0,Probably,School/Group Trip,Advertisement
+2025-09-20,18-24,4.0,Definitely,General Visit,Other
+2025-05-16,,1.0,Definitely,Special Exhibition,Social Media
+2025-06-27,,4.0,Definitely,General Visit,Word of Mouth
+2025-05-11,45-54,4.0,Definitely Not,First Visit,Website
+2025-02-21,35-44,4.0,Definitely Not,Special Exhibition,Word of Mouth
+2025-03-27,65+,4.0,Probably Not,School/Group Trip,Social Media
+2025-06-26,25-34,2.0,Probably,Membership Event,Word of Mouth
+2025-03-17,25-34,4.0,Definitely,School/Group Trip,Social Media
+2025-10-01,45-54,5.0,Not Sure,General Visit,Advertisement
+2025-07-04,65+,5.0,Probably,Special Exhibition,Website
+2025-10-16,65+,1.0,Probably,Membership Event,Advertisement
+2025-03-14,55-64,2.0,Definitely,First Visit,Advertisement
+2025-06-11,45-54,4.0,Probably,General Visit,Word of Mouth
+2025-03-03,45-54,5.0,Definitely Not,Special Exhibition,Website
+2025-01-17,35-44,2.0,Definitely,General Visit,Social Media
+2025-03-19,45-54,4.0,Definitely,Special Exhibition,Advertisement
+2025-06-02,,4.0,Definitely,General Visit,Social Media
+2025-06-03,25-34,3.0,Definitely,First Visit,Word of Mouth
+2025-10-30,18-24,4.0,Probably,School/Group Trip,Social Media
+2025-08-04,65+,3.0,Definitely,Special Exhibition,Social Media
+2025-09-22,25-34,5.0,Definitely,Special Exhibition,School
+2025-12-01,18-24,5.0,Not Sure,School/Group Trip,Website
+2025-08-04,25-34,5.0,Probably Not,Special Exhibition,Advertisement
+2025-01-23,25-34,3.0,Definitely,Special Exhibition,Social Media
+2025-03-24,18-24,3.0,Definitely,General Visit,Word of Mouth
+2025-09-26,65+,4.0,Probably,School/Group Trip,Word of Mouth
+2025-05-06,45-54,4.0,Definitely Not,General Visit,Word of Mouth
+2025-05-15,18-24,4.0,Definitely,Special Exhibition,Word of Mouth
+2025-01-12,18-24,4.0,Definitely,School/Group Trip,Social Media
+2025-11-07,25-34,4.0,Definitely,Membership Event,Word of Mouth
+2025-11-17,65+,1.0,Probably,First Visit,Social Media
+2025-11-24,35-44,4.0,Probably,General Visit,Advertisement
+2025-11-29,45-54,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-05-11,25-34,5.0,Not Sure,Membership Event,School
+2025-06-22,25-34,5.0,Definitely,Special Exhibition,Website
+2025-12-02,18-24,5.0,Definitely,General Visit,Website
+2025-08-10,45-54,4.0,Definitely,General Visit,Social Media
+2025-02-23,45-54,3.0,Not Sure,General Visit,Social Media
+2025-06-14,35-44,4.0,Not Sure,Special Exhibition,Word of Mouth
+2025-11-15,55-64,4.0,Not Sure,School/Group Trip,Word of Mouth
+2025-04-30,45-54,5.0,Probably,Membership Event,Social Media
+2025-01-10,35-44,5.0,Definitely,Special Exhibition,Other
+2025-07-30,45-54,5.0,Definitely,General Visit,School
+2025-07-31,65+,4.0,Probably,General Visit,Website
+2025-03-24,18-24,5.0,Probably Not,Special Exhibition,Social Media
+2025-10-11,25-34,5.0,Definitely,First Visit,School
+2025-11-05,18-24,3.0,Definitely,School/Group Trip,Social Media
+2025-06-08,25-34,5.0,Definitely,School/Group Trip,Social Media
+2025-11-21,55-64,4.0,Definitely,School/Group Trip,Social Media
+2025-04-03,25-34,4.0,Definitely,Special Exhibition,School
+2025-05-17,35-44,5.0,Definitely,General Visit,Other
+2025-06-20,25-34,2.0,Definitely,General Visit,Website
+2025-07-31,25-34,4.0,Definitely,First Visit,Word of Mouth
+2025-09-15,45-54,2.0,Probably,General Visit,Website
+2025-03-14,45-54,5.0,Probably Not,Special Exhibition,Social Media
+2025-08-24,45-54,4.0,Probably,School/Group Trip,Website
+2025-03-07,45-54,4.0,Definitely,General Visit,Advertisement
+2025-09-13,45-54,4.0,Probably,School/Group Trip,Website
+2025-09-12,45-54,4.0,Definitely,Special Exhibition,Advertisement
+2025-09-23,18-24,5.0,Probably,Special Exhibition,Word of Mouth
+2025-03-24,25-34,4.0,Probably,Special Exhibition,Website
+2025-10-27,25-34,2.0,Definitely,School/Group Trip,Website
+2025-06-24,45-54,3.0,Probably,First Visit,Website
+2025-01-11,45-54,3.0,Probably,School/Group Trip,Website
+2025-04-08,25-34,4.0,Probably,Membership Event,Social Media
+2025-10-17,35-44,4.0,Probably,General Visit,Social Media
+2025-09-10,25-34,2.0,Definitely,Special Exhibition,Website
+2025-12-20,35-44,5.0,Definitely,General Visit,Advertisement
+2025-10-29,55-64,4.0,Definitely,School/Group Trip,Advertisement
+2025-09-07,25-34,3.0,Definitely,Special Exhibition,Word of Mouth
+2025-05-08,45-54,5.0,Probably,Special Exhibition,Website
+2025-09-19,35-44,5.0,Probably,School/Group Trip,Website
+2025-09-27,25-34,4.0,Probably,Special Exhibition,Website
+2025-02-11,35-44,5.0,Probably Not,Special Exhibition,Word of Mouth
+2025-08-03,18-24,4.0,Definitely,Membership Event,Social Media
+2025-03-14,25-34,3.0,Definitely,Membership Event,Social Media
+2025-04-22,45-54,2.0,Probably,General Visit,School
+2025-06-21,55-64,3.0,Definitely Not,Membership Event,Word of Mouth
+2025-06-07,45-54,4.0,Probably,Membership Event,Advertisement
+2025-12-25,35-44,2.0,Definitely,General Visit,Social Media
+2025-05-17,25-34,,Probably,First Visit,Website
+2025-05-15,18-24,5.0,Probably,Special Exhibition,Social Media
+2025-01-24,65+,2.0,Definitely,First Visit,Word of Mouth
+2025-07-18,18-24,4.0,Definitely,Special Exhibition,Website
+2025-09-21,18-24,4.0,Not Sure,General Visit,Website
+2025-04-17,55-64,4.0,Definitely Not,Special Exhibition,Social Media
+2025-04-24,18-24,5.0,Definitely,General Visit,Social Media
+2025-04-01,25-34,4.0,Probably,School/Group Trip,Advertisement
+2025-12-02,55-64,5.0,Definitely,Membership Event,Website
+2025-02-05,18-24,4.0,Definitely,Special Exhibition,Advertisement
+2025-12-20,,3.0,Definitely,Special Exhibition,Word of Mouth
+2025-08-10,25-34,5.0,Definitely Not,School/Group Trip,Advertisement
+2025-09-25,25-34,4.0,Definitely,School/Group Trip,Website
+2025-01-05,25-34,4.0,Probably Not,Special Exhibition,Advertisement
+2025-05-23,25-34,5.0,Probably Not,Special Exhibition,Website
+2025-08-26,65+,5.0,Probably,General Visit,Word of Mouth
+2025-08-19,65+,4.0,Probably,Special Exhibition,Advertisement
+2025-02-07,18-24,3.0,Probably,Special Exhibition,Advertisement
+2025-03-04,25-34,4.0,Probably,First Visit,Website
+2025-12-14,45-54,2.0,Not Sure,Membership Event,Advertisement
+2025-07-29,65+,4.0,Probably,General Visit,Word of Mouth
+2025-07-25,65+,5.0,Definitely,General Visit,Word of Mouth
+2025-10-04,45-54,5.0,Probably,General Visit,Advertisement
+2025-04-06,45-54,4.0,Probably,School/Group Trip,Website
+2025-01-28,25-34,3.0,Definitely,First Visit,Social Media
+2025-10-25,25-34,5.0,Not Sure,Membership Event,School
+2025-08-01,45-54,5.0,Probably Not,General Visit,Word of Mouth
+2025-01-24,,1.0,Probably,Special Exhibition,Word of Mouth
+2025-10-13,55-64,,Definitely Not,Special Exhibition,Word of Mouth
+2025-01-10,18-24,2.0,Definitely,General Visit,School
+2025-08-03,25-34,5.0,Definitely,Special Exhibition,Other
+2025-09-13,25-34,4.0,Definitely Not,General Visit,Word of Mouth
+2025-06-24,25-34,5.0,Not Sure,General Visit,Advertisement
+2025-12-13,35-44,3.0,Not Sure,Special Exhibition,Advertisement
+2025-09-22,25-34,3.0,Definitely Not,Special Exhibition,Website
+2025-06-01,18-24,5.0,Definitely,School/Group Trip,Website
+2025-03-08,35-44,5.0,Definitely Not,Membership Event,Advertisement
+2025-07-14,55-64,4.0,Definitely,School/Group Trip,Website
+2025-03-11,55-64,4.0,Definitely,School/Group Trip,Other
+2025-04-20,25-34,2.0,Definitely,General Visit,Word of Mouth
+2025-08-09,25-34,5.0,Probably,Special Exhibition,Word of Mouth
+2025-01-26,25-34,5.0,Probably,General Visit,School
+2025-07-20,45-54,4.0,Probably,General Visit,Website
+2025-04-29,65+,4.0,Probably,School/Group Trip,Website
+2025-12-26,35-44,5.0,Not Sure,School/Group Trip,Social Media
+2025-01-27,45-54,,Definitely,General Visit,Word of Mouth
+2025-07-07,18-24,2.0,Definitely,Special Exhibition,Word of Mouth
+2025-05-09,55-64,5.0,Probably Not,General Visit,Social Media
+2025-07-27,25-34,5.0,Definitely,Special Exhibition,Website
+2025-01-02,25-34,5.0,Probably,General Visit,School
+2025-04-27,25-34,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-04-04,55-64,5.0,Probably,Special Exhibition,Word of Mouth
+2025-12-06,35-44,4.0,Not Sure,General Visit,Social Media
+2025-05-15,55-64,4.0,Probably,Membership Event,Word of Mouth
+2025-09-24,25-34,4.0,Probably,School/Group Trip,Advertisement
+2025-10-20,45-54,3.0,Definitely,Special Exhibition,Social Media
+2025-04-27,18-24,2.0,Definitely,School/Group Trip,Website
+2025-08-22,18-24,5.0,Definitely,First Visit,Other
+2025-05-03,55-64,5.0,Not Sure,Membership Event,School
+2025-08-07,45-54,4.0,Definitely,General Visit,Advertisement
+2025-08-14,25-34,4.0,Probably,Special Exhibition,Advertisement
+2025-11-05,45-54,1.0,Definitely,General Visit,Advertisement
+2025-01-02,25-34,2.0,Definitely,Membership Event,Website
+2025-04-26,18-24,3.0,Definitely,Membership Event,Website
+2025-06-01,35-44,,Definitely,Special Exhibition,Word of Mouth
+2025-06-18,55-64,3.0,Probably,Membership Event,School
+2025-12-03,25-34,5.0,Probably,Special Exhibition,Advertisement
+2025-05-10,25-34,4.0,Not Sure,Special Exhibition,Website
+2025-06-05,55-64,4.0,Definitely,Membership Event,School
+2025-12-24,55-64,3.0,Definitely,School/Group Trip,Website
+2025-07-16,25-34,4.0,Not Sure,School/Group Trip,Social Media
+2025-07-26,18-24,5.0,Not Sure,Membership Event,Social Media
+2025-05-03,25-34,2.0,Definitely,School/Group Trip,Word of Mouth
+2025-10-12,25-34,4.0,Definitely,School/Group Trip,School
+2025-01-23,18-24,2.0,Definitely,Special Exhibition,Word of Mouth
+2025-05-09,25-34,3.0,Probably Not,Membership Event,Word of Mouth
+2025-04-14,45-54,5.0,Probably,First Visit,Social Media
+2025-12-12,18-24,3.0,Probably,General Visit,Word of Mouth
+2025-06-10,45-54,5.0,Not Sure,General Visit,School
+2025-05-14,25-34,5.0,Definitely,Membership Event,School
+2025-01-18,18-24,4.0,Probably,Special Exhibition,Website
+2025-03-02,18-24,5.0,Probably Not,School/Group Trip,Word of Mouth
+2025-09-23,25-34,5.0,Probably,General Visit,Word of Mouth
+2025-12-11,25-34,5.0,Definitely,Special Exhibition,Advertisement
+2025-01-18,45-54,4.0,Not Sure,School/Group Trip,Word of Mouth
+2025-03-24,55-64,4.0,Probably,General Visit,Word of Mouth
+2025-01-31,65+,5.0,Definitely,General Visit,Social Media
+2025-02-11,25-34,5.0,Probably,General Visit,School
+2025-04-12,35-44,4.0,Probably,General Visit,School
+2025-01-30,25-34,5.0,Definitely,General Visit,Word of Mouth
+2025-12-12,35-44,5.0,Probably,General Visit,School
+2025-04-23,35-44,4.0,Not Sure,General Visit,School
+2025-08-08,65+,4.0,Definitely,General Visit,Advertisement
+2025-05-05,55-64,5.0,Definitely,General Visit,Advertisement
+2025-03-26,55-64,5.0,Definitely,General Visit,Word of Mouth
+2025-08-13,45-54,5.0,Not Sure,School/Group Trip,Social Media
+2025-05-12,35-44,5.0,Probably Not,First Visit,Social Media
+2025-02-01,55-64,5.0,Definitely,Special Exhibition,Social Media
+2025-04-06,55-64,2.0,Definitely,General Visit,Website
+2025-11-01,55-64,4.0,Not Sure,General Visit,Word of Mouth
+2025-11-14,35-44,4.0,Not Sure,General Visit,Word of Mouth
+2025-06-16,25-34,5.0,Not Sure,Special Exhibition,Website
+2025-04-12,25-34,5.0,Probably,School/Group Trip,Website
+2025-01-01,55-64,5.0,Definitely,General Visit,Social Media
+2025-03-10,35-44,2.0,Definitely,General Visit,Advertisement
+2025-10-29,55-64,3.0,Probably,General Visit,School
+2025-08-12,45-54,5.0,Probably Not,Special Exhibition,Social Media
+2025-06-12,45-54,2.0,Definitely,Special Exhibition,School
+2025-04-01,35-44,4.0,Not Sure,Special Exhibition,Social Media
+2025-09-30,65+,5.0,Definitely,Special Exhibition,Website
+2025-12-22,55-64,4.0,Probably,Membership Event,Advertisement
+2025-02-18,35-44,4.0,Probably,General Visit,Social Media
+2025-04-17,55-64,5.0,Definitely Not,Special Exhibition,School
+2025-06-27,35-44,4.0,Definitely,Special Exhibition,Social Media
+2025-06-05,25-34,4.0,Definitely,First Visit,School
+2025-01-26,35-44,3.0,Probably,General Visit,Advertisement
+2025-04-17,55-64,5.0,Probably,Special Exhibition,Word of Mouth
+2025-08-22,18-24,4.0,Definitely,General Visit,Word of Mouth
+2025-01-21,18-24,2.0,Probably,Special Exhibition,Social Media
+2025-02-08,25-34,4.0,Definitely,Special Exhibition,Website
+2025-11-18,55-64,5.0,Definitely,Special Exhibition,Advertisement
+2025-06-10,55-64,2.0,Definitely Not,First Visit,Website
+2025-02-11,55-64,3.0,Definitely,Special Exhibition,Other
+2025-03-24,25-34,5.0,Definitely,First Visit,Social Media
+2025-02-08,25-34,5.0,Probably,General Visit,Other
+2025-04-20,35-44,3.0,Definitely,General Visit,Website
+2025-12-22,55-64,3.0,Not Sure,General Visit,Other
+2025-09-13,18-24,4.0,Probably Not,Membership Event,Advertisement
+2025-01-01,35-44,5.0,Definitely,Special Exhibition,Advertisement
+2025-04-01,18-24,5.0,Not Sure,General Visit,Advertisement
+2025-09-03,45-54,5.0,Probably Not,General Visit,Advertisement
+2025-11-20,25-34,4.0,Definitely Not,General Visit,Social Media
+2025-03-23,25-34,5.0,Definitely,General Visit,Word of Mouth
+2025-04-06,35-44,2.0,Definitely,General Visit,Other
+2025-11-14,,5.0,Definitely,Membership Event,Advertisement
+2025-12-21,45-54,5.0,Probably Not,Special Exhibition,Advertisement
+2025-01-18,65+,3.0,Not Sure,General Visit,Other
+2025-03-15,35-44,5.0,Not Sure,Special Exhibition,Advertisement
+2025-10-14,35-44,5.0,Definitely,School/Group Trip,School
+2025-06-23,18-24,4.0,Definitely,General Visit,Advertisement
+2025-01-26,55-64,4.0,Definitely,Special Exhibition,Other
+2025-04-12,55-64,5.0,Definitely,Special Exhibition,Advertisement
+2025-04-12,45-54,2.0,Definitely,Membership Event,Advertisement
+2025-04-07,35-44,3.0,Definitely Not,School/Group Trip,Word of Mouth
+2025-12-31,18-24,5.0,Probably Not,Special Exhibition,Social Media
+2025-06-19,25-34,4.0,Definitely,Special Exhibition,Website
+2025-08-11,25-34,5.0,Probably,General Visit,Website
+2025-02-27,25-34,4.0,Not Sure,Special Exhibition,Advertisement
+2025-03-27,65+,5.0,Definitely,School/Group Trip,Advertisement
+2025-08-15,55-64,4.0,Definitely,First Visit,Website
+2025-08-03,18-24,4.0,Probably,General Visit,Social Media
+2025-04-02,35-44,3.0,Probably,General Visit,Social Media
+2025-07-07,18-24,5.0,Definitely,Membership Event,Website
+2025-05-14,18-24,5.0,Probably,School/Group Trip,Social Media
+2025-05-14,55-64,5.0,Definitely,Special Exhibition,Social Media
+2025-06-13,25-34,4.0,Probably,Membership Event,Social Media
+2025-05-06,18-24,2.0,Not Sure,General Visit,Other
+2025-01-08,25-34,1.0,Probably Not,School/Group Trip,Other
+2025-03-24,18-24,,Not Sure,General Visit,Website
+2025-05-02,35-44,5.0,Definitely,First Visit,Website
+2025-06-29,18-24,3.0,Not Sure,General Visit,Word of Mouth
+2025-05-14,25-34,4.0,Probably,Special Exhibition,Social Media
+2025-11-20,45-54,3.0,Probably,Special Exhibition,Other
+2025-01-07,65+,5.0,Probably,Special Exhibition,Social Media
+2025-03-25,25-34,4.0,Definitely,General Visit,Social Media
+2025-11-21,55-64,3.0,Not Sure,General Visit,Social Media
+2025-05-05,35-44,4.0,Probably,Special Exhibition,Other
+2025-06-05,35-44,3.0,Definitely,School/Group Trip,Other
+2025-02-26,55-64,5.0,Definitely Not,General Visit,Social Media
+2025-12-03,55-64,2.0,Definitely,Membership Event,Other
+2025-11-30,25-34,5.0,Probably,First Visit,Word of Mouth
+2025-08-06,45-54,5.0,Probably,School/Group Trip,School
+2025-10-13,25-34,5.0,Not Sure,Membership Event,Word of Mouth
+2025-01-06,65+,5.0,Probably,School/Group Trip,Word of Mouth
+2025-03-30,65+,5.0,Definitely,General Visit,Website
+2025-04-26,45-54,4.0,Definitely,Special Exhibition,Social Media
+2025-08-13,65+,4.0,Probably Not,General Visit,Social Media
+2025-08-10,45-54,5.0,Definitely,General Visit,School
+2025-11-11,45-54,5.0,Definitely Not,School/Group Trip,Word of Mouth
+2025-07-06,25-34,4.0,Probably,Special Exhibition,Website
+2025-09-01,25-34,4.0,Definitely,Membership Event,Advertisement
+2025-10-09,25-34,4.0,Probably,Membership Event,School
+2025-10-20,18-24,3.0,Not Sure,General Visit,Social Media
+2025-08-19,25-34,5.0,Probably Not,Special Exhibition,Advertisement
+2025-05-16,45-54,3.0,Definitely Not,Membership Event,Word of Mouth
+2025-04-28,55-64,4.0,Probably Not,First Visit,Social Media
+2025-12-02,25-34,5.0,Definitely,School/Group Trip,Social Media
+2025-05-23,45-54,5.0,Definitely Not,General Visit,Advertisement
+2025-06-22,65+,4.0,Probably,General Visit,Website
+2025-05-04,65+,3.0,Probably,School/Group Trip,Website
+2025-03-21,25-34,1.0,Definitely,General Visit,Word of Mouth
+2025-01-08,18-24,1.0,Not Sure,Special Exhibition,Social Media
+2025-07-03,35-44,4.0,Probably,School/Group Trip,School
+2025-12-30,55-64,2.0,Definitely,School/Group Trip,Word of Mouth
+2025-12-16,35-44,4.0,Not Sure,School/Group Trip,Advertisement
+2025-12-11,55-64,5.0,Probably,General Visit,School
+2025-02-16,55-64,5.0,Probably,School/Group Trip,Social Media
+2025-10-20,55-64,4.0,Definitely,General Visit,Word of Mouth
+2025-06-29,65+,4.0,Not Sure,General Visit,School
+2025-01-04,55-64,4.0,Not Sure,Special Exhibition,Social Media
+2025-08-05,45-54,5.0,Definitely,First Visit,Word of Mouth
+2025-09-29,35-44,5.0,Probably,General Visit,Social Media
+2025-01-03,65+,5.0,Definitely,General Visit,Word of Mouth
+2025-08-08,55-64,4.0,Definitely,Special Exhibition,Website
+2025-01-27,65+,2.0,Definitely,School/Group Trip,Word of Mouth
+2025-03-09,25-34,3.0,Definitely,School/Group Trip,Social Media
+2025-10-29,25-34,4.0,Not Sure,General Visit,Word of Mouth
+2025-05-13,65+,4.0,Probably,First Visit,Advertisement
+2025-09-09,35-44,1.0,Probably,General Visit,School
+2025-06-25,35-44,5.0,Probably,General Visit,Advertisement
+2025-02-23,45-54,5.0,Definitely,First Visit,Website
+2025-06-13,35-44,4.0,Definitely,Special Exhibition,Word of Mouth
+2025-12-29,25-34,4.0,Definitely,General Visit,Word of Mouth
+2025-05-24,45-54,4.0,Definitely,General Visit,Website
+2025-02-16,25-34,5.0,Definitely,General Visit,Social Media
+2025-01-09,35-44,3.0,Probably,School/Group Trip,Social Media
+2025-01-21,18-24,2.0,Definitely,Special Exhibition,Word of Mouth
+2025-01-25,35-44,2.0,Definitely,First Visit,Website
+2025-01-16,25-34,5.0,Probably Not,General Visit,Social Media
+2025-03-04,18-24,1.0,Definitely,General Visit,Social Media
+2025-03-22,55-64,2.0,Probably,General Visit,Word of Mouth
+2025-11-22,65+,4.0,Definitely,General Visit,Other
+2025-02-07,45-54,4.0,Definitely,Special Exhibition,Website
+2025-11-13,45-54,2.0,Probably Not,Special Exhibition,Social Media
+2025-08-19,35-44,4.0,Probably Not,General Visit,Advertisement
+2025-10-21,35-44,4.0,Probably Not,Membership Event,Social Media
+2025-01-24,35-44,4.0,Not Sure,Special Exhibition,Word of Mouth
+2025-02-01,35-44,5.0,Definitely Not,Special Exhibition,Word of Mouth
+2025-10-16,55-64,4.0,Definitely,General Visit,Word of Mouth
+2025-05-05,25-34,4.0,Probably,General Visit,Social Media
+2025-10-16,65+,4.0,Not Sure,School/Group Trip,Word of Mouth
+2025-09-28,18-24,1.0,Definitely,Special Exhibition,Website
+2025-07-04,25-34,3.0,Not Sure,Special Exhibition,Social Media
+2025-12-04,45-54,3.0,Probably Not,General Visit,Advertisement
+2025-01-26,18-24,,Definitely,Special Exhibition,Website
+2025-05-31,45-54,4.0,Definitely,First Visit,Advertisement
+2025-06-28,35-44,3.0,Definitely,General Visit,Social Media
+2025-07-07,,2.0,Definitely,School/Group Trip,Website
+2025-09-19,35-44,2.0,Not Sure,School/Group Trip,School
+2025-01-13,65+,5.0,Probably,School/Group Trip,Advertisement
+2025-12-13,25-34,5.0,Definitely,Membership Event,Social Media
+2025-03-28,25-34,5.0,Definitely,General Visit,Social Media
+2025-03-15,25-34,4.0,Definitely,General Visit,Word of Mouth
+2025-04-15,25-34,2.0,Probably,School/Group Trip,Website
+2025-03-13,25-34,3.0,Definitely,General Visit,Social Media
+2025-02-25,65+,4.0,Definitely,General Visit,Social Media
+2025-07-23,25-34,5.0,Definitely Not,First Visit,Advertisement
+2025-01-12,25-34,5.0,Definitely,First Visit,Word of Mouth
+2025-09-25,45-54,4.0,Definitely Not,Membership Event,Website
+2025-09-26,35-44,3.0,Not Sure,General Visit,Word of Mouth
+2025-08-24,25-34,4.0,Probably,School/Group Trip,Social Media
+2025-05-18,35-44,5.0,Not Sure,Membership Event,School
+2025-04-14,55-64,4.0,Definitely,School/Group Trip,Website
+2025-02-22,35-44,4.0,Definitely,Special Exhibition,Website
+2025-10-28,55-64,5.0,Probably,First Visit,Word of Mouth
+2025-11-26,18-24,5.0,Not Sure,General Visit,School
+2025-05-11,45-54,5.0,Definitely,General Visit,Other
+2025-07-06,25-34,5.0,Definitely,Special Exhibition,Other
+2025-09-30,35-44,4.0,Definitely,General Visit,Other
+2025-03-14,45-54,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-05-04,25-34,5.0,Definitely Not,School/Group Trip,Other
+2025-10-29,55-64,5.0,Definitely,General Visit,Website
+2025-12-12,18-24,4.0,Probably Not,Special Exhibition,Website
+2025-06-16,45-54,3.0,Definitely Not,General Visit,Advertisement
+2025-09-10,25-34,4.0,Definitely,Special Exhibition,Social Media
+2025-09-21,25-34,4.0,Not Sure,General Visit,Website
+2025-06-06,35-44,5.0,Definitely,General Visit,Word of Mouth
+2025-01-24,45-54,,Definitely,General Visit,Website
+2025-10-05,35-44,2.0,Definitely Not,Special Exhibition,Social Media
+2025-01-29,35-44,5.0,Probably,First Visit,Social Media
+2025-02-10,45-54,4.0,Definitely Not,School/Group Trip,Social Media
+2025-02-27,55-64,5.0,Probably,General Visit,Other
+2025-02-02,45-54,3.0,Probably,Special Exhibition,Word of Mouth
+2025-11-04,18-24,5.0,Probably,Special Exhibition,Word of Mouth
+2025-12-18,45-54,5.0,Definitely,First Visit,Website
+2025-11-08,35-44,5.0,Definitely,General Visit,School
+2025-12-20,25-34,2.0,Definitely,General Visit,Social Media
+2025-04-13,35-44,3.0,Definitely,First Visit,Social Media
+2025-05-24,55-64,2.0,Definitely Not,General Visit,Social Media
+2025-06-24,25-34,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-10-02,35-44,4.0,Definitely,Special Exhibition,Social Media
+2025-05-29,25-34,3.0,Definitely,Special Exhibition,Website
+2025-08-14,25-34,5.0,Probably,School/Group Trip,Website
+2025-01-23,35-44,2.0,Definitely,Membership Event,School
+2025-03-13,25-34,4.0,Definitely,Membership Event,Social Media
+2025-08-24,55-64,4.0,Probably Not,General Visit,Advertisement
+2025-06-25,55-64,4.0,Definitely,Membership Event,Word of Mouth
+2025-11-07,,5.0,Probably,Special Exhibition,Social Media
+2025-01-12,35-44,3.0,Probably,Membership Event,Word of Mouth
+2025-08-24,45-54,4.0,Probably,Special Exhibition,Social Media
+2025-05-15,45-54,3.0,Probably,General Visit,School
+2025-11-29,65+,4.0,Definitely,School/Group Trip,Word of Mouth
+2025-02-07,25-34,5.0,Definitely,General Visit,Website
+2025-03-07,35-44,2.0,Definitely Not,General Visit,Word of Mouth
+2025-10-29,55-64,4.0,Definitely,First Visit,Social Media
+2025-12-08,25-34,5.0,Probably,School/Group Trip,Advertisement
+2025-07-30,35-44,3.0,Probably Not,General Visit,Website
+2025-03-15,,5.0,Definitely,Special Exhibition,Social Media
+2025-02-07,35-44,3.0,Definitely,School/Group Trip,Word of Mouth
+2025-05-19,55-64,3.0,Definitely,Special Exhibition,Social Media
+2025-08-27,65+,4.0,Definitely,Membership Event,Word of Mouth
+2025-10-30,45-54,5.0,Definitely,General Visit,Word of Mouth
+2025-08-27,35-44,5.0,Probably Not,General Visit,Advertisement
+2025-05-24,,5.0,Not Sure,School/Group Trip,School
+2025-01-13,55-64,2.0,Definitely,First Visit,Word of Mouth
+2025-02-20,55-64,4.0,Definitely Not,Special Exhibition,Website
+2025-01-30,18-24,,Definitely,Membership Event,Other
+2025-05-30,18-24,4.0,Probably,Membership Event,Website
+2025-08-23,45-54,4.0,Probably,Special Exhibition,Website
+2025-10-18,45-54,4.0,Not Sure,General Visit,Advertisement
+2025-02-14,25-34,5.0,Probably,General Visit,Website
+2025-05-02,35-44,5.0,Probably,Special Exhibition,Social Media
+2025-12-22,18-24,,Probably Not,General Visit,Other
+2025-07-31,35-44,4.0,Probably,General Visit,Advertisement
+2025-09-05,35-44,5.0,Definitely,Special Exhibition,Other
+2025-10-30,45-54,5.0,Probably,General Visit,Social Media
+2025-05-12,55-64,5.0,Definitely,General Visit,Social Media
+2025-05-25,25-34,2.0,Definitely,Special Exhibition,Social Media
+2025-02-23,25-34,3.0,Probably Not,First Visit,Advertisement
+2025-07-27,55-64,5.0,Probably Not,General Visit,Social Media
+2025-09-01,18-24,3.0,Definitely,Special Exhibition,School
+2025-07-19,25-34,4.0,Probably,Special Exhibition,School
+2025-10-15,55-64,4.0,Definitely,Membership Event,Social Media
+2025-07-05,35-44,5.0,Definitely,Special Exhibition,Social Media
+2025-01-25,65+,3.0,Definitely,Special Exhibition,Advertisement
+2025-10-16,55-64,4.0,Definitely,General Visit,Website
+2025-03-04,45-54,5.0,Definitely,Special Exhibition,Advertisement
+2025-04-15,25-34,3.0,Not Sure,Special Exhibition,Website
+2025-12-19,45-54,3.0,Not Sure,School/Group Trip,Website
+2025-12-23,18-24,3.0,Definitely,Special Exhibition,Advertisement
+2025-06-03,25-34,3.0,Probably,General Visit,Website
+2025-01-13,35-44,5.0,Probably,Special Exhibition,Website
+2025-09-25,55-64,5.0,Definitely,First Visit,Word of Mouth
+2025-02-19,18-24,5.0,Definitely,Membership Event,School
+2025-11-20,35-44,5.0,Probably,Membership Event,Website
+2025-04-02,55-64,3.0,Probably,Special Exhibition,Word of Mouth
+2025-12-20,35-44,4.0,Probably Not,Special Exhibition,Social Media
+2025-03-25,25-34,5.0,Definitely,Special Exhibition,Social Media
+2025-10-04,55-64,5.0,Definitely,Special Exhibition,Other
+2025-11-10,55-64,4.0,Probably,General Visit,Social Media
+2025-06-26,55-64,5.0,Definitely,School/Group Trip,Other
+2025-12-29,45-54,4.0,Definitely,General Visit,School
+2025-10-31,35-44,3.0,Probably Not,General Visit,Social Media
+2025-03-05,55-64,5.0,Definitely,General Visit,Word of Mouth
+2025-11-11,65+,3.0,Probably,School/Group Trip,Advertisement
+2025-04-29,25-34,2.0,Definitely,School/Group Trip,School
+2025-08-14,25-34,5.0,Definitely Not,Special Exhibition,Word of Mouth
+2025-10-13,45-54,5.0,Definitely,First Visit,Word of Mouth
+2025-03-14,18-24,2.0,Definitely,School/Group Trip,Social Media
+2025-01-20,25-34,5.0,Definitely,Special Exhibition,Advertisement
+2025-04-01,18-24,4.0,Definitely,Special Exhibition,School
+2025-11-16,45-54,5.0,Definitely,School/Group Trip,Social Media
+2025-07-18,45-54,4.0,Not Sure,School/Group Trip,Website
+2025-09-03,25-34,4.0,Probably Not,Membership Event,Advertisement
+2025-10-25,25-34,5.0,Definitely,First Visit,Word of Mouth
+2025-11-28,55-64,,Probably,Special Exhibition,Advertisement
+2025-12-30,65+,5.0,Not Sure,School/Group Trip,Website
+2025-12-13,18-24,4.0,Probably Not,General Visit,School
+2025-02-12,45-54,5.0,Probably,Special Exhibition,Social Media
+2025-05-24,35-44,3.0,Not Sure,Special Exhibition,Word of Mouth
+2025-10-11,55-64,4.0,Probably,School/Group Trip,Advertisement
+2025-02-16,25-34,4.0,Definitely,First Visit,School
+2025-06-28,25-34,4.0,Definitely,General Visit,Advertisement
+2025-11-30,25-34,3.0,Probably Not,First Visit,Word of Mouth
+2025-02-20,55-64,4.0,Definitely Not,General Visit,Advertisement
+2025-11-06,25-34,5.0,Probably,General Visit,Social Media
+2025-11-05,25-34,4.0,Not Sure,General Visit,Advertisement
+2025-09-17,35-44,5.0,Definitely,General Visit,Website
+2025-10-31,35-44,5.0,Probably,General Visit,Advertisement
+2025-12-19,25-34,2.0,Definitely Not,General Visit,Advertisement
+2025-03-29,55-64,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-08-21,35-44,5.0,Probably,School/Group Trip,Social Media
+2025-06-04,18-24,4.0,Probably,School/Group Trip,Other
+2025-08-11,35-44,5.0,Probably,General Visit,Advertisement
+2025-12-27,35-44,3.0,Not Sure,School/Group Trip,Word of Mouth
+2025-07-30,55-64,5.0,Definitely,First Visit,Other
+2025-06-23,55-64,4.0,Probably,General Visit,Social Media
+2025-03-12,45-54,4.0,Definitely,General Visit,School
+2025-04-25,55-64,5.0,Definitely,Special Exhibition,Advertisement
+2025-04-21,45-54,3.0,Probably,School/Group Trip,Social Media
+2025-08-24,35-44,,Probably,First Visit,Website
+2025-10-06,,3.0,Probably,General Visit,Advertisement
+2025-09-02,35-44,4.0,Definitely,Membership Event,Social Media
+2025-04-24,18-24,5.0,Probably,General Visit,Social Media
+2025-04-12,45-54,4.0,Definitely,Special Exhibition,Social Media
+2025-05-29,55-64,5.0,Not Sure,Special Exhibition,Social Media
+2025-01-18,,4.0,Not Sure,Membership Event,Social Media
+2025-06-25,55-64,3.0,Not Sure,General Visit,Social Media
+2025-03-18,25-34,2.0,Definitely,First Visit,Advertisement
+2025-04-02,18-24,3.0,Not Sure,School/Group Trip,Other
+2025-11-03,25-34,4.0,Probably Not,School/Group Trip,Advertisement
+2025-08-12,65+,5.0,Definitely,Membership Event,Website
+2025-08-01,25-34,5.0,Not Sure,Membership Event,Website
+2025-09-29,45-54,5.0,Definitely,School/Group Trip,Word of Mouth
+2025-11-26,25-34,4.0,Not Sure,Special Exhibition,Social Media
+2025-11-28,65+,3.0,Probably,First Visit,Word of Mouth
+2025-03-16,45-54,4.0,Definitely,First Visit,Advertisement
+2025-06-08,55-64,4.0,Probably Not,General Visit,Other
+2025-10-18,18-24,5.0,Probably,Special Exhibition,Advertisement
+2025-01-23,45-54,5.0,Definitely Not,General Visit,Social Media
+2025-07-07,18-24,3.0,Definitely,General Visit,Social Media
+2025-11-29,45-54,4.0,Probably,Special Exhibition,Other
+2025-02-22,25-34,5.0,Probably Not,School/Group Trip,Word of Mouth
+2025-11-16,65+,5.0,Probably,Special Exhibition,Social Media
+2025-07-14,25-34,5.0,Definitely,Special Exhibition,Website
+2025-06-23,35-44,3.0,Probably,Special Exhibition,School
+2025-01-25,65+,2.0,Definitely,School/Group Trip,Social Media
+2025-10-11,,2.0,Definitely,General Visit,Advertisement
+2025-09-21,25-34,4.0,Probably,School/Group Trip,Word of Mouth
+2025-01-16,,3.0,Probably,General Visit,Advertisement
+2025-06-27,18-24,3.0,Definitely,General Visit,Social Media
+2025-10-13,35-44,5.0,Probably Not,General Visit,Word of Mouth
+2025-09-20,25-34,5.0,Definitely,First Visit,Other
+2025-11-29,45-54,3.0,Probably,Special Exhibition,Website
+2025-02-07,18-24,5.0,Not Sure,Special Exhibition,Social Media
+2025-03-05,55-64,2.0,Not Sure,First Visit,Website
+2025-09-02,35-44,1.0,Probably,School/Group Trip,Other
+2025-09-30,25-34,4.0,Probably Not,Special Exhibition,Advertisement
+2025-04-16,25-34,4.0,Probably Not,Special Exhibition,Social Media
+2025-08-03,55-64,3.0,Definitely,Special Exhibition,School
+2025-04-13,25-34,4.0,Definitely,General Visit,Word of Mouth
+2025-04-21,55-64,4.0,Definitely Not,Membership Event,Word of Mouth
+2025-12-09,35-44,5.0,Definitely Not,Special Exhibition,Advertisement
+2025-01-15,65+,3.0,Probably,Special Exhibition,Social Media
+2025-04-28,35-44,5.0,Definitely,Special Exhibition,Social Media
+2025-03-16,18-24,4.0,Definitely,Special Exhibition,Word of Mouth
+2025-01-23,45-54,5.0,Probably Not,Special Exhibition,Other
+2025-10-09,35-44,,Definitely,First Visit,Social Media
+2025-07-23,18-24,3.0,Definitely Not,General Visit,Word of Mouth
+2025-03-22,25-34,5.0,Definitely,Membership Event,Other
+2025-01-19,35-44,4.0,Probably,Special Exhibition,Website
+2025-12-23,45-54,4.0,Definitely,General Visit,Social Media
+2025-11-17,45-54,,Definitely,Special Exhibition,Word of Mouth
+2025-05-06,35-44,3.0,Definitely,Special Exhibition,Word of Mouth
+2025-05-30,35-44,4.0,Probably,First Visit,Social Media
+2025-05-27,35-44,4.0,Definitely,General Visit,School
+2025-02-27,55-64,4.0,Definitely,School/Group Trip,School
+2025-09-21,,4.0,Not Sure,General Visit,Website
+2025-01-05,45-54,5.0,Definitely,School/Group Trip,Other
+2025-12-23,25-34,5.0,Not Sure,General Visit,Website
+2025-08-15,55-64,5.0,Definitely,School/Group Trip,Word of Mouth
+2025-04-08,35-44,4.0,Not Sure,School/Group Trip,Other
+2025-01-23,45-54,4.0,Probably,General Visit,Other
+2025-09-25,65+,5.0,Not Sure,First Visit,Website
+2025-07-25,35-44,2.0,Not Sure,General Visit,Other
+2025-10-16,25-34,5.0,Definitely,Membership Event,School
+2025-01-04,35-44,1.0,Probably,Special Exhibition,Word of Mouth
+2025-03-28,25-34,5.0,Probably,Special Exhibition,Advertisement
+2025-05-23,35-44,1.0,Definitely,School/Group Trip,Advertisement
+2025-06-12,18-24,4.0,Not Sure,School/Group Trip,Website
+2025-10-29,55-64,4.0,Definitely,Special Exhibition,Social Media
+2025-10-27,65+,5.0,Probably,General Visit,Other
+2025-12-03,45-54,5.0,Definitely,General Visit,Social Media
+2025-04-27,18-24,2.0,Probably,General Visit,School
+2025-05-11,45-54,3.0,Definitely,School/Group Trip,Word of Mouth
+2025-12-13,25-34,3.0,Definitely,Membership Event,School
+2025-12-24,65+,4.0,Probably,Membership Event,School
+2025-01-30,25-34,5.0,Definitely,Membership Event,Website
+2025-01-04,35-44,4.0,Definitely,Special Exhibition,Website
+2025-12-05,45-54,4.0,Probably,General Visit,Website
+2025-07-26,55-64,5.0,Definitely,General Visit,Word of Mouth
+2025-12-14,45-54,4.0,Not Sure,Special Exhibition,Word of Mouth
+2025-06-09,25-34,4.0,Definitely,First Visit,Social Media
+2025-04-26,35-44,4.0,Definitely,School/Group Trip,Word of Mouth
+2025-07-07,35-44,5.0,Probably,General Visit,Advertisement
+2025-12-05,25-34,5.0,Definitely,General Visit,Website
+2025-06-22,35-44,4.0,Definitely Not,School/Group Trip,Social Media
+2025-10-29,65+,5.0,Definitely,School/Group Trip,Word of Mouth
+2025-07-29,18-24,4.0,Definitely,School/Group Trip,Social Media
+2025-11-19,45-54,2.0,Definitely,School/Group Trip,School
+2025-07-27,65+,5.0,Not Sure,General Visit,Social Media
+2025-05-05,45-54,,Probably Not,Special Exhibition,School
+2025-01-10,35-44,5.0,Definitely,General Visit,Social Media
+2025-03-21,65+,2.0,Probably,General Visit,Other
+2025-03-31,35-44,4.0,Definitely,Special Exhibition,Word of Mouth
+2025-03-28,25-34,,Not Sure,School/Group Trip,Other
+2025-07-24,55-64,4.0,Probably,General Visit,Advertisement
+2025-11-20,35-44,4.0,Probably,General Visit,Social Media
+2025-09-12,25-34,5.0,Definitely,Special Exhibition,Advertisement
+2025-05-25,45-54,5.0,Definitely,General Visit,Social Media
+2025-12-05,65+,4.0,Probably,First Visit,Website
+2025-07-30,25-34,4.0,Probably,First Visit,School
+2025-01-27,18-24,4.0,Probably,School/Group Trip,School
+2025-05-30,25-34,,Not Sure,School/Group Trip,Social Media
+2025-01-17,35-44,4.0,Definitely,General Visit,Word of Mouth
+2025-11-27,45-54,5.0,Definitely,School/Group Trip,Advertisement
+2025-08-22,45-54,3.0,Probably,Special Exhibition,School
+2025-07-10,65+,3.0,Definitely Not,Special Exhibition,Social Media
+2025-10-08,65+,4.0,Definitely,General Visit,Other
+2025-12-06,35-44,3.0,Definitely,School/Group Trip,Social Media
+2025-05-11,35-44,3.0,Definitely Not,School/Group Trip,Word of Mouth
+2025-02-14,45-54,5.0,Not Sure,Special Exhibition,Social Media
+2025-01-19,45-54,3.0,Probably,General Visit,School
+2025-12-12,45-54,5.0,Definitely,General Visit,Social Media
+2025-10-25,35-44,3.0,Definitely,General Visit,Advertisement
+2025-10-18,45-54,5.0,Definitely,General Visit,Website
+2025-10-25,35-44,4.0,Probably,Special Exhibition,Website
+2025-02-28,65+,5.0,Probably Not,Special Exhibition,Social Media
+2025-03-19,18-24,5.0,Definitely,General Visit,Advertisement
+2025-03-27,18-24,4.0,Definitely Not,School/Group Trip,Website
+2025-03-21,25-34,3.0,Probably Not,School/Group Trip,School
+2025-02-12,25-34,5.0,Definitely,General Visit,School
+2025-08-26,65+,5.0,Probably,General Visit,Advertisement
+2025-04-03,45-54,5.0,Probably,School/Group Trip,Advertisement
+2025-06-07,65+,4.0,Definitely,School/Group Trip,Website
+2025-11-03,55-64,4.0,Probably,First Visit,School
+2025-10-06,55-64,5.0,Probably Not,Special Exhibition,Advertisement
+2025-02-26,18-24,5.0,Definitely,General Visit,Advertisement
+2025-04-17,35-44,5.0,Probably Not,General Visit,Word of Mouth
+2025-05-30,55-64,5.0,Definitely Not,General Visit,Website
+2025-02-23,65+,3.0,Definitely Not,Special Exhibition,Word of Mouth
+2025-04-30,,5.0,Definitely,General Visit,Website
+2025-02-27,18-24,1.0,Definitely,General Visit,Social Media
+2025-04-18,35-44,5.0,Not Sure,Special Exhibition,Advertisement
+2025-04-06,45-54,4.0,Probably,Membership Event,Social Media
+2025-05-21,25-34,5.0,Not Sure,Membership Event,Word of Mouth
+2025-01-15,18-24,3.0,Definitely,Special Exhibition,School
+2025-10-22,25-34,4.0,Probably,Special Exhibition,Word of Mouth
+2025-05-07,35-44,5.0,Definitely,First Visit,Social Media
+2025-01-18,45-54,5.0,Definitely,Special Exhibition,Advertisement
+2025-12-03,35-44,2.0,Definitely,School/Group Trip,School
+2025-05-09,65+,5.0,Probably,General Visit,Website
+2025-06-29,25-34,5.0,Definitely,General Visit,School
+2025-02-16,45-54,5.0,Probably,General Visit,Other
+2025-04-10,45-54,5.0,Not Sure,General Visit,Website
+2025-01-21,25-34,2.0,Definitely,Special Exhibition,Website
+2025-06-25,55-64,1.0,Definitely,Special Exhibition,Website
+2025-12-02,25-34,4.0,Not Sure,General Visit,School
+2025-10-29,55-64,4.0,Definitely,Special Exhibition,Website
+2025-03-03,18-24,3.0,Definitely,Membership Event,Word of Mouth
+2025-05-11,65+,1.0,Definitely,Membership Event,Social Media
+2025-08-07,35-44,3.0,Definitely,Special Exhibition,Website
+2025-10-16,65+,5.0,Not Sure,First Visit,Social Media
+2025-04-13,18-24,5.0,Probably,School/Group Trip,Website
+2025-09-20,25-34,2.0,Definitely,Special Exhibition,School
+2025-04-04,25-34,5.0,Definitely,General Visit,Advertisement
+2025-12-08,35-44,3.0,Probably,General Visit,Social Media
+2025-03-04,65+,5.0,Definitely,General Visit,Advertisement
+2025-10-26,45-54,4.0,Probably,First Visit,Other
+2025-09-09,45-54,1.0,Probably,Membership Event,Website
+2025-06-17,45-54,3.0,Probably,General Visit,School
+2025-03-20,55-64,4.0,Definitely,General Visit,Website
+2025-03-30,55-64,4.0,Probably Not,Special Exhibition,Social Media
+2025-08-25,45-54,5.0,Definitely,Special Exhibition,Social Media
+2025-04-20,18-24,2.0,Probably,Special Exhibition,Website
+2025-11-08,45-54,3.0,Probably,School/Group Trip,Website
+2025-04-12,25-34,4.0,Definitely,General Visit,Social Media
+2025-08-28,18-24,5.0,Definitely,General Visit,Social Media
+2025-05-17,55-64,5.0,Probably Not,Special Exhibition,Other
+2025-01-23,35-44,4.0,Not Sure,General Visit,Social Media
+2025-09-12,45-54,5.0,Not Sure,Membership Event,School
+2025-12-03,35-44,5.0,Probably,Special Exhibition,Word of Mouth
+2025-09-26,45-54,4.0,Not Sure,School/Group Trip,Advertisement
+2025-12-23,35-44,4.0,Not Sure,Special Exhibition,Website
+2025-02-18,25-34,5.0,Not Sure,School/Group Trip,Word of Mouth
+2025-09-12,45-54,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-05-11,55-64,5.0,Definitely,Special Exhibition,Word of Mouth
+2025-07-03,18-24,4.0,Not Sure,Special Exhibition,School
+2025-03-22,18-24,5.0,Not Sure,School/Group Trip,Website
+2025-11-13,25-34,3.0,Definitely,Special Exhibition,Word of Mouth
+2025-06-04,65+,4.0,Definitely,General Visit,School
+2025-02-21,25-34,5.0,Probably Not,General Visit,Advertisement
+2025-03-29,45-54,4.0,Definitely,School/Group Trip,Word of Mouth
+2025-04-22,35-44,5.0,Not Sure,School/Group Trip,Social Media
+2025-12-05,45-54,4.0,Probably,School/Group Trip,School
+2025-12-26,25-34,5.0,Not Sure,School/Group Trip,Word of Mouth
+2025-01-06,55-64,4.0,Probably,General Visit,Social Media
+2025-06-22,18-24,5.0,Probably,First Visit,Word of Mouth
+2025-05-13,25-34,3.0,Definitely,First Visit,Word of Mouth
+2025-10-02,65+,5.0,Definitely,General Visit,Social Media
+2025-10-28,55-64,5.0,Probably,First Visit,Social Media
+2025-10-10,55-64,5.0,Not Sure,Special Exhibition,Website
+2025-09-03,25-34,4.0,Probably Not,First Visit,Website
+2025-09-13,45-54,5.0,Definitely,First Visit,Word of Mouth
+2025-05-08,55-64,5.0,Definitely,General Visit,Other
+2025-11-03,65+,4.0,Definitely,School/Group Trip,School
+2025-11-14,25-34,4.0,Probably Not,General Visit,Advertisement
+2025-09-16,45-54,3.0,Definitely,School/Group Trip,Social Media
+2025-07-04,25-34,4.0,Not Sure,Special Exhibition,Social Media
+2025-08-27,25-34,4.0,Not Sure,Membership Event,Advertisement
+2025-10-14,45-54,5.0,Not Sure,Special Exhibition,Website
+2025-07-01,18-24,4.0,Definitely Not,General Visit,Social Media
+2025-04-26,18-24,5.0,Definitely,General Visit,Word of Mouth
+2025-11-24,25-34,3.0,Not Sure,First Visit,Word of Mouth
+2025-10-25,25-34,5.0,Definitely,General Visit,Website
+2025-03-20,45-54,5.0,Probably,Membership Event,Website
+2025-04-01,25-34,3.0,Definitely,Special Exhibition,Other
+2025-08-26,45-54,3.0,Probably Not,School/Group Trip,Social Media
+2025-08-25,45-54,4.0,Probably,Special Exhibition,Website
+2025-08-31,25-34,5.0,Not Sure,School/Group Trip,Website
+2025-11-24,55-64,4.0,Probably,Special Exhibition,Other
+2025-03-17,55-64,5.0,Definitely Not,Special Exhibition,Advertisement
+2025-10-04,45-54,4.0,Definitely,First Visit,Word of Mouth
+2025-06-14,55-64,4.0,Probably,First Visit,Advertisement
+2025-01-27,65+,3.0,Probably,General Visit,Social Media
+2025-09-13,45-54,3.0,Definitely,General Visit,Website
+2025-04-27,25-34,,Definitely,General Visit,Website
+2025-06-03,,5.0,Definitely,General Visit,Advertisement
+2025-06-07,45-54,3.0,Definitely,General Visit,Advertisement
+2025-03-16,25-34,4.0,Definitely,Special Exhibition,Social Media
+2025-08-28,25-34,5.0,Definitely,Special Exhibition,Social Media
+2025-11-11,18-24,3.0,Probably Not,School/Group Trip,Website
+2025-07-12,35-44,4.0,Definitely,Special Exhibition,Word of Mouth
+2025-04-25,25-34,4.0,Definitely,School/Group Trip,Website
+2025-06-06,35-44,4.0,Probably,General Visit,Website
+2025-01-23,55-64,5.0,Probably,Membership Event,Word of Mouth
+2025-05-14,18-24,5.0,Probably,School/Group Trip,School
+2025-01-25,45-54,4.0,Not Sure,First Visit,Word of Mouth
+2025-07-15,25-34,5.0,Definitely,Special Exhibition,Other
+2025-07-02,45-54,3.0,Probably,General Visit,Word of Mouth
+2025-04-18,35-44,1.0,Definitely,School/Group Trip,Social Media
+2025-04-12,18-24,2.0,Definitely,Special Exhibition,Website
+2025-05-09,45-54,4.0,Probably,Special Exhibition,Social Media
+2025-09-02,25-34,5.0,Definitely,General Visit,Website
+2025-01-10,55-64,5.0,Not Sure,General Visit,Advertisement
+2025-08-21,45-54,5.0,Probably,Special Exhibition,Website
+2025-12-16,18-24,4.0,Probably,General Visit,Word of Mouth
+2025-01-11,18-24,5.0,Definitely,General Visit,Website
+2025-12-16,35-44,5.0,Definitely,School/Group Trip,Social Media
+2025-12-07,25-34,3.0,Definitely,Special Exhibition,Advertisement
+2025-09-28,25-34,4.0,Definitely,General Visit,Social Media
+2025-10-23,45-54,5.0,Not Sure,General Visit,Advertisement
+2025-07-06,55-64,5.0,Probably Not,General Visit,Website
+2025-06-24,65+,5.0,Definitely Not,Membership Event,Other
+2025-08-18,25-34,4.0,Probably,General Visit,Word of Mouth
+2025-01-06,25-34,4.0,Definitely,School/Group Trip,Website
+2025-01-31,65+,3.0,Definitely Not,First Visit,Website
+2025-03-16,18-24,5.0,Probably,First Visit,Word of Mouth
+2025-07-18,45-54,4.0,Probably,Special Exhibition,Advertisement
+2025-06-04,35-44,5.0,Probably,Special Exhibition,Advertisement
+2025-05-19,55-64,4.0,Probably,School/Group Trip,Website
+2025-05-22,55-64,5.0,Probably Not,Membership Event,Social Media
+2025-12-21,25-34,5.0,Definitely,Membership Event,Word of Mouth
+2025-02-11,25-34,3.0,Probably,General Visit,Other
+2025-11-25,65+,4.0,Probably,Membership Event,Website
+2025-03-09,25-34,5.0,Definitely,Special Exhibition,Website
+2025-08-19,18-24,4.0,Definitely,School/Group Trip,Advertisement
+2025-09-06,35-44,4.0,Definitely Not,Special Exhibition,Advertisement
+2025-11-22,55-64,5.0,Probably,General Visit,Word of Mouth
+2025-01-03,55-64,5.0,Probably,Special Exhibition,Other
+2025-03-04,18-24,4.0,Probably Not,General Visit,Advertisement
+2025-11-03,35-44,3.0,Definitely,School/Group Trip,Website
+2025-11-20,18-24,4.0,Definitely,Special Exhibition,Website
+2025-08-24,55-64,5.0,Probably,Special Exhibition,Advertisement
+2025-12-16,55-64,5.0,Probably,General Visit,Advertisement
+2025-05-07,45-54,4.0,Definitely,General Visit,Advertisement
+2025-04-22,35-44,4.0,Probably,General Visit,Other
+2025-07-20,,4.0,Probably,Special Exhibition,Word of Mouth
+2025-04-16,35-44,4.0,Not Sure,Special Exhibition,Social Media
+2025-07-11,55-64,3.0,Definitely Not,First Visit,Other
+2025-06-26,25-34,4.0,Probably,Special Exhibition,Social Media
+2025-02-20,25-34,5.0,Probably,School/Group Trip,Website
+2025-10-10,35-44,4.0,Not Sure,School/Group Trip,Advertisement
+2025-02-19,45-54,5.0,Definitely,Membership Event,Other
+2025-12-12,35-44,5.0,Probably,Special Exhibition,School
+2025-01-29,18-24,5.0,Definitely,Special Exhibition,Website
+2025-01-02,55-64,5.0,Definitely Not,Special Exhibition,Website
+2025-11-26,25-34,5.0,Probably,General Visit,School
+2025-11-11,25-34,4.0,Probably Not,Special Exhibition,Word of Mouth
+2025-07-21,35-44,5.0,Definitely,First Visit,Website
+2025-04-07,35-44,5.0,Probably,First Visit,Website
+2025-02-07,55-64,5.0,Definitely,Special Exhibition,Social Media
+2025-07-26,65+,5.0,Probably,First Visit,Website
+2025-12-04,35-44,5.0,Not Sure,School/Group Trip,Social Media
+2025-06-26,35-44,5.0,Probably,First Visit,Website
+2025-06-30,35-44,4.0,Not Sure,Special Exhibition,Website
+2025-02-15,55-64,4.0,Not Sure,First Visit,Social Media
+2025-07-17,55-64,5.0,Definitely,General Visit,Social Media
+2025-11-11,35-44,3.0,Definitely Not,Special Exhibition,Word of Mouth
