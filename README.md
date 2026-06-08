@@ -1,15 +1,15 @@
 # Visitor Insight Pipeline
 
-A Python data analytics project that cleans, analyzes, and visualizes visitor data to support data-informed decision-making. Covers the full analytics lifecycle across ticketing, survey responses, and audience engagement for a large venue operation.
+a python data analytics project that cleans, analyzes, and visualizes visitor data to support data-informed decision-making. Covers the full analytics lifecycle across ticketing, survey responses, and audience engagement for a large venue operation.
 
-## What It Does
+## what it does !
 
-- **Data cleaning**: removes duplicates, handles missing values, caps outliers, and validates records across two datasets (ticketing + surveys)
-- **Analysis**: monthly visitor trends, revenue tracking, ticket type breakdowns, satisfaction scoring by demographics, recommendation rates, and discovery channel analysis
-- **Visualization**: produces charts (bar, line, pie, horizontal bar) using matplotlib
-- **Reporting**: generates a summary report with key findings and actionable recommendations
+- **data cleaning**: removes duplicates, handles missing values, caps outliers, and validates records across two datasets (ticketing + surveys)
+- **analysis**: monthly visitor trends, revenue tracking, ticket type breakdowns, satisfaction scoring by demographics, recommendation rates, and discovery channel analysis
+- **visualization**: produces charts (bar, line, pie, horizontal bar) using matplotlib
+- **reporting**: generates a summary report with key findings and actionable recommendations
 
-## Tech Stack
+## tech Stack
 
 - Python (pandas, numpy, matplotlib)
 - CSV data ingestion and cleaning
