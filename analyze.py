@@ -12,31 +12,24 @@ import matplotlib.pyplot as plt
 import matplotlib.ticker as mticker
 import os
 
-# ============================================================
-# 1. LOAD & CLEAN DATA
-# ============================================================
+
 
 def load_and_clean_tickets(path="data/ticketing_data.csv"):
     df = pd.read_csv(path, parse_dates=["visit_date"])
 
     initial_rows = len(df)
 
-    # remove exact duplicates
     df = df.drop_duplicates()
     dupes_removed = initial_rows - len(df)
 
-    # handle missing visit durations: fill with median
     median_duration = df["visit_duration_mins"].median()
     df["visit_duration_mins"] = df["visit_duration_mins"].fillna(median_duration)
 
-    # handle missing purchase source: fill with 'Unknown'
     df["purchase_source"] = df["purchase_source"].fillna("Unknown")
 
-    # cap outlier durations (below 15 min or above 480 min)
     df.loc[df["visit_duration_mins"] < 15, "visit_duration_mins"] = median_duration
     df.loc[df["visit_duration_mins"] > 480, "visit_duration_mins"] = median_duration
 
-    # add derived columns
     df["month_num"] = df["visit_date"].dt.month
     df["week"] = df["visit_date"].dt.isocalendar().week.astype(int)
     df["is_weekend"] = df["day_of_week"].isin(["Saturday", "Sunday"])
@@ -51,14 +44,11 @@ def load_and_clean_surveys(path="data/survey_data.csv"):
 
     initial_rows = len(df)
 
-    # drop rows missing satisfaction score (core metric)
     df = df.dropna(subset=["satisfaction_score"])
     df["satisfaction_score"] = df["satisfaction_score"].astype(int)
 
-    # fill missing age group
     df["age_group"] = df["age_group"].fillna("Unknown")
 
-    # add month
     df["month_num"] = df["survey_date"].dt.month
     df["month"] = df["survey_date"].dt.month_name()
 
@@ -66,9 +56,6 @@ def load_and_clean_surveys(path="data/survey_data.csv"):
     return df
 
 
-# ============================================================
-# 2. ANALYSIS FUNCTIONS
-# ============================================================
 
 def monthly_visitors_and_revenue(df):
     monthly = df.groupby("month_num").agg(
@@ -125,9 +112,6 @@ def discovery_channels(surveys):
     return surveys["heard_from"].value_counts()
 
 
-# ============================================================
-# 3. VISUALIZATION
-# ============================================================
 
 def setup_style():
     plt.rcParams.update({
@@ -146,7 +130,6 @@ def setup_style():
 def plot_monthly_overview(monthly, out_dir="output"):
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 5))
 
-    # visitors by month
     colors = ["#2c7fb8" if v >= monthly["visitors"].quantile(0.75) else "#a6bddb"
               for v in monthly["visitors"]]
     ax1.bar(monthly["month_label"], monthly["visitors"], color=colors, edgecolor="white", linewidth=0.5)
@@ -154,7 +137,6 @@ def plot_monthly_overview(monthly, out_dir="output"):
     ax1.set_ylabel("Visitors")
     ax1.set_xlabel("")
 
-    # revenue by month
     ax2.plot(monthly["month_label"], monthly["total_revenue"], color="#e34a33",
              marker="o", linewidth=2, markersize=6)
     ax2.fill_between(monthly["month_label"], monthly["total_revenue"], alpha=0.1, color="#e34a33")
@@ -191,7 +173,6 @@ def plot_ticket_types(df, out_dir="output"):
 def plot_satisfaction(surveys, out_dir="output"):
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 5))
 
-    # by age group
     sat_age = satisfaction_by_age(surveys)
     sat_age = sat_age[sat_age["age_group"] != "Unknown"]
     ax1.barh(sat_age["age_group"], sat_age["satisfaction_score"],
@@ -200,7 +181,6 @@ def plot_satisfaction(surveys, out_dir="output"):
     ax1.set_xlabel("Satisfaction (1-5)")
     ax1.set_xlim(1, 5)
 
-    # by visit reason
     sat_reason = satisfaction_by_reason(surveys)
     ax2.barh(sat_reason["visit_reason"], sat_reason["satisfaction_score"],
              color="#8856a7", edgecolor="white", linewidth=0.5)
@@ -299,29 +279,22 @@ RECOMMENDATIONS
     print(report)
 
 
-# ============================================================
-# 4. MAIN
-# ============================================================
 
 def main():
     os.makedirs("output", exist_ok=True)
     setup_style()
 
-    # load and clean
     tickets = load_and_clean_tickets()
     surveys = load_and_clean_surveys()
 
-    # analyze
     monthly = monthly_visitors_and_revenue(tickets)
 
-    # visualize
     plot_monthly_overview(monthly)
     plot_ticket_types(tickets)
     plot_satisfaction(surveys)
     plot_recommendations(surveys)
     plot_discovery_channels(surveys)
 
-    # report
     generate_summary_report(tickets, surveys, monthly)
 
     print("\nAnalysis complete. All outputs saved to /output directory.")
