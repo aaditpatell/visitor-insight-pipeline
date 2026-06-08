@@ -10,7 +10,6 @@ import os
 
 np.random.seed(42)
 
-# --- Ticketing Data ---
 n_visitors = 8000
 dates = pd.date_range("2025-01-01", "2025-12-31", freq="D")
 
@@ -20,10 +19,9 @@ for _ in range(n_visitors):
     day_of_week = visit_date.dayofweek
     month = visit_date.month
 
-    # seasonal weighting: summer and december are busier
     if month in [6, 7, 8]:
         if np.random.random() < 0.3:
-            continue  # thin out non-summer to make summer heavier
+            continue 
     elif month == 12:
         pass
     else:
@@ -38,7 +36,6 @@ for _ in range(n_visitors):
     price_map = {"Adult": 23, "Student": 18, "Senior": 18, "Child": 14, "Member": 0}
     base_price = price_map[ticket_type]
 
-    # special exhibition surcharge
     special_exhibit = np.random.choice([0, 1], p=[0.6, 0.4])
     if special_exhibit and ticket_type != "Member":
         base_price += 8
@@ -63,21 +60,17 @@ for _ in range(n_visitors):
 
 df_tickets = pd.DataFrame(ticket_records)
 
-# introduce some messiness for cleaning practice
-# duplicate rows
+
 dupes = df_tickets.sample(n=40, random_state=7)
 df_tickets = pd.concat([df_tickets, dupes], ignore_index=True)
 
-# missing values
 missing_idx = np.random.choice(df_tickets.index, size=60, replace=False)
 df_tickets.loc[missing_idx[:30], "visit_duration_mins"] = np.nan
 df_tickets.loc[missing_idx[30:], "purchase_source"] = np.nan
 
-# outlier durations
 outlier_idx = np.random.choice(df_tickets.index, size=10, replace=False)
 df_tickets.loc[outlier_idx, "visit_duration_mins"] = np.random.choice([5, 600, 720, 800], size=10)
 
-# --- Survey Data ---
 n_surveys = 1200
 survey_records = []
 for _ in range(n_surveys):
@@ -111,12 +104,10 @@ for _ in range(n_surveys):
 
 df_surveys = pd.DataFrame(survey_records)
 
-# missing survey values
 missing_survey = np.random.choice(df_surveys.index, size=50, replace=False)
 df_surveys.loc[missing_survey[:25], "satisfaction_score"] = np.nan
 df_surveys.loc[missing_survey[25:], "age_group"] = np.nan
 
-# --- Save ---
 os.makedirs("data", exist_ok=True)
 df_tickets.to_csv("data/ticketing_data.csv", index=False)
 df_surveys.to_csv("data/survey_data.csv", index=False)
