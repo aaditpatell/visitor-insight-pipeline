@@ -1,6 +1,6 @@
 # Visitor Insight Pipeline
 
-a python data analytics project that cleans, analyzes, and visualizes visitor data to support data-informed decision-making. Covers the full analytics lifecycle across ticketing, survey responses, and audience engagement for a large venue operation.
+a python data analytics project that cleans, analyzes, and visualizes visitor data to support data-informed decision-making. covers the full analytics lifecycle across ticketing, survey responses, and audience engagement for a large venue operation !
 
 ## what it does !
 
@@ -16,7 +16,7 @@ a python data analytics project that cleans, analyzes, and visualizes visitor da
 - Statistical analysis and aggregation
 - Data visualization
 
-## Project Structure
+## project structure & stuff
 
 ```
 visitor-insight-pipeline/
@@ -36,7 +36,7 @@ visitor-insight-pipeline/
     README.md
 ```
 
-## How to Run
+## how to run
 
 ```bash
 pip install pandas numpy matplotlib
@@ -44,11 +44,11 @@ python generate_data.py
 python analyze.py
 ```
 
-Outputs are saved to the `output/` directory.
+outputs are saved to the `output/` directory.
 
-## Sample Outputs
+## sample Outputs
 
-The analysis produces:
+the analysis produces:
 - Monthly visitor count and revenue trends
 - Visitor breakdown by ticket type and purchase channel
 - Satisfaction scores segmented by age group and visit reason
