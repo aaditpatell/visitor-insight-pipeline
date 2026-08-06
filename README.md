@@ -4,9 +4,9 @@ a python data analytics project that cleans, analyzes, and visualizes visitor da
 
 ## what it does !
 
-- **data cleaning**: removes duplicates, handles missing values, caps outliers, and validates records across two datasets (ticketing + surveys)
+- **data cleaning**: removes duplicates, handles missing values, caps outliers, and validates records across two datasets (ticketing + surveys) ((a cool feature implemented with the help of my probability & statistics TA was when inputting new values for null cases it uses the median instead of the mean as it is less likely to be skewed by outliers!)
 - **analysis**: monthly visitor trends, revenue tracking, ticket type breakdowns, satisfaction scoring by demographics, recommendation rates, and discovery channel analysis
-- **visualization**: produces charts (bar, line, pie, horizontal bar) using matplotlib
+- **visualization**: produces charts (bar, line, pie, horizontal bar) using matplotlib for easy understanding
 - **reporting**: generates a summary report with key findings and actionable recommendations
 
 ## tech Stack
